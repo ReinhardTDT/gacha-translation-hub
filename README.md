@@ -4,7 +4,11 @@ Um launcher simples para **instalar, manter atualizada e abrir** a tradução pt
 **Azur Promilia**. Ele baixa a tradução mais recente, entrega ao patcher da comunidade
 (CPDD) e abre o jogo — tudo por aqui.
 
-<p align="center"><img src="imagens/01-launcher.png" width="640" alt="Tela do launcher"></p>
+## 📺 Vídeo-tutorial
+
+https://github.com/ReinhardTDT/gacha-translation-hub/raw/main/video-tutorial.mp4
+
+> Prefere ler? O passo a passo com imagens está logo abaixo.
 
 - ✅ Acha o jogo no seu PC sozinho
 - ✅ Baixa e atualiza a tradução automaticamente
