@@ -6,7 +6,7 @@ Um launcher simples para **instalar, manter atualizada e abrir** a tradução pt
 
 ## 📺 Vídeo-tutorial
 
-https://github.com/user-attachments/assets/67b20fcc-7f65-4fbc-a377-4da43f0e0959
+https://github.com/user-attachments/assets/63d14f75-fe24-4f63-98e7-b75bc5336ead
 
 **▶ O vídeo toca aqui mesmo** (1 min, **sem áudio**). A explicação do que ele mostra está
 logo abaixo; e o passo a passo escrito, mais abaixo ainda.
