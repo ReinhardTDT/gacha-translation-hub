@@ -6,10 +6,10 @@ Um launcher simples para **instalar, manter atualizada e abrir** a tradução pt
 
 ## 📺 Vídeo-tutorial
 
-[<img src="imagens/video-thumb.png" width="640" alt="Assista ao vídeo-tutorial">](https://github.com/ReinhardTDT/gacha-translation-hub/raw/main/video-tutorial.mp4)
+https://github.com/user-attachments/assets/67b20fcc-7f65-4fbc-a377-4da43f0e0959
 
-**▶ Clique na imagem acima para assistir** (1 min, sem áudio). Prefere ler? O passo a passo
-com imagens está logo abaixo.
+**▶ O vídeo toca aqui mesmo** (1 min, **sem áudio**). A explicação do que ele mostra está
+logo abaixo; e o passo a passo escrito, mais abaixo ainda.
 
 ### O que acontece no vídeo (explicação)
 
