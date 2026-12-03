@@ -6,9 +6,36 @@ Um launcher simples para **instalar, manter atualizada e abrir** a tradução pt
 
 ## 📺 Vídeo-tutorial
 
-<video src="https://github.com/ReinhardTDT/gacha-translation-hub/raw/main/video-tutorial.mp4" controls width="720"></video>
+[<img src="imagens/video-thumb.png" width="640" alt="Assista ao vídeo-tutorial">](https://github.com/ReinhardTDT/gacha-translation-hub/raw/main/video-tutorial.mp4)
 
-> Prefere ler? O passo a passo com imagens está logo abaixo.
+**▶ Clique na imagem acima para assistir** (1 min, sem áudio). Prefere ler? O passo a passo
+com imagens está logo abaixo.
+
+### O que acontece no vídeo (explicação)
+
+O vídeo é **sem áudio**, então aqui vai o que está sendo mostrado, por partes:
+
+1. **O jogo está sendo restaurado para o japonês.** Isso só é preciso **quando o jogo recebe
+   uma atualização oficial**. Por quê? Quando a Yostar atualiza o jogo, ela troca alguns
+   arquivos — justamente os que a tradução tinha alterado. Se você aplicasse a tradução por
+   cima de um jogo atualizado pela metade, os textos ficariam **misturados** (parte traduzida,
+   parte não). Restaurar devolve o jogo ao original japonês, limpo, antes de qualquer coisa.
+
+2. **Abrir o jogo para atualizar — só se tiver atualização.** Depois de restaurar, se havia
+   uma atualização do jogo, você abriria o jogo, deixaria ele baixar a atualização e fecharia.
+   **No vídeo não havia atualização do jogo**, então esse passo foi pulado: não precisei abrir
+   o jogo para atualizar.
+
+3. **Aplicar a tradução.** Como não tinha atualização, foi só clicar direto em **"Aplicar
+   tradução"**. O launcher entrega a tradução ao launcher da CPDD; nele, clica-se só em
+   **"Apply translation"** (não precisa do "Update and launch"). O launcher fecha a CPDD
+   sozinho quando termina.
+
+4. **A tela final de sucesso**, igual à do vídeo: *"Tradução aplicada com sucesso!"* — e aí é
+   só jogar pelo botão **Jogar**.
+
+> **Resumindo:** restaurar só é preciso quando o **jogo** atualiza. Se for só a **tradução**
+> que mudou, o botão vira direto **"Atualizar tradução"** — nem passa pela restauração.
 
 - ✅ Acha o jogo no seu PC sozinho
 - ✅ Baixa e atualiza a tradução automaticamente
@@ -92,13 +119,21 @@ Da próxima vez, é só clicar em **Jogar** aqui no launcher. 🎮
 
 ## Quando sair uma atualização
 
-O launcher checa sozinho e avisa. Depende do tipo:
+O launcher checa sozinho e avisa. São dois casos:
 
-- **Só a tradução mudou** (o jogo não atualizou): o botão vira **"Atualizar tradução"**.
-  Clique, deixe aplicar na CPDD, e depois jogue.
-- **O jogo atualizou**: o launcher mostra **"Restaurar para japonês"** primeiro. Faça esse
-  passo (ele devolve o jogo ao original japonês com segurança), deixe o jogo se atualizar,
-  e só então aplique a tradução nova. O próprio launcher te guia nessa ordem.
+**1. Só a tradução mudou (o jogo NÃO atualizou)** — o caso mais comum.
+- O botão **"Jogar"** vira **"Atualizar tradução"**.
+- Clique, deixe aplicar na CPDD ("Apply translation"), e pronto: é só **Jogar**.
+- Não passa por restauração nenhuma.
+
+**2. O jogo (oficial) atualizou.**
+- O launcher mostra **"Restaurar para japonês"**. Clique — ele devolve o jogo ao original,
+  com segurança (usando as cópias que a CPDD guardou).
+- Depois de restaurar, o botão principal já fica em **"Aplicar tradução"**. Então:
+  - se o jogo tinha atualização pendente, clique em **"O jogo tinha atualização? Abra o
+    jogo"**, deixe o jogo atualizar, feche, e então **"Aplicar tradução"**;
+  - se não tinha atualização, é só clicar direto em **"Aplicar tradução"**.
+- O launcher te mostra esses passos na tela.
 
 ---
 
