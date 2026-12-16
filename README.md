@@ -1,165 +1,89 @@
 # Gacha Translation Hub
 
-Um launcher simples para **instalar, manter atualizada e abrir** a tradução pt-BR do
-**Azur Promilia**. Ele baixa a tradução mais recente, entrega ao patcher da comunidade
-(CPDD) e abre o jogo — tudo por aqui.
+Um launcher simples para **instalar, manter atualizada e abrir** as traduções
+pt-BR dos jogos abaixo — tudo pelo Hub, sem precisar de outro programa:
 
-## 📺 Vídeo-tutorial
-
-https://github.com/user-attachments/assets/63d14f75-fe24-4f63-98e7-b75bc5336ead
-
-**▶ O vídeo toca aqui mesmo** (1 min, **sem áudio**). A explicação do que ele mostra está
-logo abaixo; e o passo a passo escrito, mais abaixo ainda.
-
-### O que acontece no vídeo (explicação)
-
-O vídeo é **sem áudio**, então aqui vai o que está sendo mostrado, por partes:
-
-1. **O jogo está sendo restaurado para o japonês.** Isso só é preciso **quando o jogo recebe
-   uma atualização oficial**. Por quê? Quando a Yostar atualiza o jogo, ela troca alguns
-   arquivos — justamente os que a tradução tinha alterado. Se você aplicasse a tradução por
-   cima de um jogo atualizado pela metade, os textos ficariam **misturados** (parte traduzida,
-   parte não). Restaurar devolve o jogo ao original japonês, limpo, antes de qualquer coisa.
-
-2. **Abrir o jogo para atualizar — só se tiver atualização.** Depois de restaurar, se havia
-   uma atualização do jogo, você abriria o jogo, deixaria ele baixar a atualização e fecharia.
-   **No vídeo não havia atualização do jogo**, então esse passo foi pulado: não precisei abrir
-   o jogo para atualizar.
-
-3. **Aplicar a tradução.** Como não tinha atualização, foi só clicar direto em **"Aplicar
-   tradução"**. O launcher entrega a tradução ao launcher da CPDD; nele, clica-se só em
-   **"Apply translation"** (não precisa do "Update and launch"). O launcher fecha a CPDD
-   sozinho quando termina.
-
-4. **A tela final de sucesso**, igual à do vídeo: *"Tradução aplicada com sucesso!"* — e aí é
-   só jogar pelo botão **Jogar**.
-
-> **Resumindo:** restaurar só é preciso quando o **jogo** atualiza. Se for só a **tradução**
-> que mudou, o botão vira direto **"Atualizar tradução"** — nem passa pela restauração.
+- **Azur Promilia** (versão japonesa para PC)
+- **Punishing: Gray Raven** (Steam)
+- **Neverness to Everness** (Steam)
+- **Stella Sora** (Steam)
+- **Chaos Zero Nightmare** (global)
 
 - ✅ Acha o jogo no seu PC sozinho
-- ✅ Baixa e atualiza a tradução automaticamente
-- ✅ Mostra as novidades de cada versão e quantos downloads já teve
+- ✅ Baixa, confere e aplica a tradução mais recente
+- ✅ Mantém o **próprio Hub** atualizado sozinho
 - ✅ **Não coleta dados, não tem telemetria** — veja [PRIVACIDADE.md](PRIVACIDADE.md)
 
 ---
 
-## Antes de começar
+## 1) Instalação (2 minutos)
 
-Você precisa de **duas coisas instaladas**:
+1. Baixe o instalador mais recente em
+   **[Releases](https://github.com/ReinhardTDT/gacha-translation-hub/releases/latest)**
+   (arquivo `Gacha-Translation-Hub-<versão>-setup.exe`).
+2. Abra o instalador e conclua. Se o Windows avisar *“editor desconhecido”*:
+   **Mais informações → Executar assim mesmo**.
+3. Abra o **Gacha Translation Hub** pelo atalho da Área de Trabalho ou do Menu Iniciar.
 
-1. **Azur Promilia** (versão japonesa para PC, da Yostar).
-2. **O patcher da comunidade CPDD** (o mesmo que aplica o inglês). Abra ele **uma vez** e
-   escolha a pasta do jogo nele. É a CPDD quem aplica a tradução; o launcher só facilita.
+> Pré-requisito: o jogo precisa estar **instalado** (Steam ou launcher oficial),
+> com a conta logada uma vez.
 
-> Não sabe instalar o jogo ou o patcher? Veja o tutorial da tradução:
-> **https://github.com/ReinhardTDT/azur-promilia-ptbr**
+## 2) Aplicar a tradução (primeira vez)
 
----
+1. Abra o Hub — ele encontra o jogo sozinho. Se não encontrar, clique em
+   **Localizar jogo** e escolha a pasta/exe do jogo.
+2. Selecione o jogo na biblioteca.
+3. **Feche o jogo** se ele estiver aberto.
+4. Clique em **Instalar tradução** e aguarde baixar e aplicar
+   (dá para cancelar no botão **Cancelar** durante o download).
+5. Clique em **Jogar** e divirta-se.
 
-## Etapa 1 — Baixar e instalar o launcher
+O Hub faz backup do arquivo original antes de mexer em qualquer coisa — é ele
+que permite restaurar depois, sem precisar reinstalar o jogo.
 
-1. Vá em **[Releases](../../releases)** (aqui no GitHub) e baixe o
-   **`Gacha-Translation-Hub-…-setup.exe`**.
-2. Abra o instalador.
-3. Se o Windows mostrar **"editor desconhecido"**, clique em **Mais informações →
-   Executar assim mesmo**. É normal: o programa ainda não tem assinatura paga. Ele é
-   aberto e não coleta nada (dá para conferir o SHA-256 na própria release).
-4. Pronto: cria atalho no **Menu Iniciar** e na **Área de Trabalho**.
+## 3) Atualização do Hub (o próprio launcher)
 
----
+Você **não precisa baixar instalador novo na mão**:
 
-## Etapa 2 — Abrir o launcher
+- Ao abrir, o Hub consulta a Release mais recente. Se houver versão nova, aparece
+  o aviso **“Atualização do launcher disponível”** → clique em **Atualizar**:
+  ele baixa, instala e reinicia sozinho (assinado, só do repositório oficial).
+- Ignorou o aviso? Ele volta na próxima abertura. Também vale baixar o setup
+  novo da página de Releases e instalar por cima, do mesmo jeito da instalação.
 
-Abra o **Gacha Translation Hub**. Ele acha o jogo sozinho e mostra a tradução, os
-downloads e as novidades.
+## 4) Atualização das traduções
 
-<p align="center"><img src="imagens/01-launcher.png" width="680" alt="Launcher aberto"></p>
+- **Automática (recomendado):** deixe **Configurações → Atualizar traduções
+  automaticamente** ligado. Ao abrir e a cada 30 minutos o Hub confere, baixa e
+  aplica a tradução nova sozinho (com o jogo fechado). Você só precisa jogar.
+- **Manual:** abra o Hub, clique em **Verificar** e, se aparecer, em
+  **Atualizar tradução**.
 
-> Se ele não achar o jogo (por exemplo, instalado em outro drive), clique em
-> **"Escolher outra pasta…"** e aponte o `AzurPromiliaJP.exe`.
+### Quando o jogo em si atualizar
 
----
+A ordem certa é **restaurar → atualizar o jogo → aplicar de novo**:
 
-## Etapa 3 — Instalar a tradução
+1. Na página do jogo no Hub, clique em **“Saiu atualização do jogo?”** e confirme
+   (o Hub devolve o jogo ao original; pode pedir para fechar jogo/launchers).
+2. Abra o jogo pelo launcher/Steam, deixe a atualização baixar por completo e feche.
+3. No Hub, clique em **Aplicar tradução** de novo.
 
-Clique no botão principal:
+Se foi **só a tradução** que mudou, nada disso: é direto **Atualizar tradução**.
 
-- Primeira vez: **"Instalar tradução"**.
-- Quando sair uma versão nova: o botão vira **"Atualizar tradução"**.
+## 5) Coisas úteis nas Configurações
 
-O launcher baixa a tradução, confere o arquivo e **abre a CPDD** para aplicar.
+- **Tamanho da interface:** Pequena (90%), Média (100%), Grande (115%) ou Muito grande (130%).
+- **Tema:** claro, escuro ou igual ao Windows.
+- **Bandeja:** feche no X e o Hub fica no ícone perto do relógio (menu com Jogar/Abrir hub/Sair).
+- **Discord:** mostre o jogo atual no seu perfil (Rich Presence) e entre para a comunidade.
 
----
+## Suporte
 
-## Etapa 4 — Aplicar na CPDD
+Algo não aplicou ou deu erro?
 
-Quando a CPDD abrir, clique **só no botão "Apply translation"**.
+1. Abra **Configurações → Copiar diagnóstico** (versões, estados e erros recentes).
+2. Cole no nosso Discord com um print do aviso, se houver:
+   **https://discord.gg/VcS2zzuDPh**
 
-> ⚠️ **Não precisa clicar em "Update and launch".** É só o **"Apply translation"**.
-
-<p align="center"><img src="imagens/03-cpdd-apply.png" width="680" alt="Botão Apply translation na CPDD"></p>
-
-Espere a CPDD terminar de aplicar. O launcher **fecha a CPDD sozinho** quando ela acaba.
-
----
-
-## Etapa 5 — Jogar
-
-Aparece **"Tradução aplicada com sucesso!"**. Escolha como abrir:
-
-- **Abrir pelo nosso launcher** (recomendado): abre o jogo direto, já traduzido.
-- **Abrir pelo launcher da CPDD**: abre a CPDD para você clicar em "Launch game".
-
-<p align="center"><img src="imagens/04-aplicada.png" width="680" alt="Pop-up de tradução aplicada"></p>
-
-Da próxima vez, é só clicar em **Jogar** aqui no launcher. 🎮
-
----
-
-## Quando sair uma atualização
-
-O launcher checa sozinho e avisa. São dois casos:
-
-**1. Só a tradução mudou (o jogo NÃO atualizou)** — o caso mais comum.
-- O botão **"Jogar"** vira **"Atualizar tradução"**.
-- Clique, deixe aplicar na CPDD ("Apply translation"), e pronto: é só **Jogar**.
-- Não passa por restauração nenhuma.
-
-**2. O jogo (oficial) atualizou.**
-- O launcher mostra **"Restaurar para japonês"**. Clique — ele devolve o jogo ao original,
-  com segurança (usando as cópias que a CPDD guardou).
-- Depois de restaurar, o botão principal já fica em **"Aplicar tradução"**. Então:
-  - se o jogo tinha atualização pendente, clique em **"O jogo tinha atualização? Abra o
-    jogo"**, deixe o jogo atualizar, feche, e então **"Aplicar tradução"**;
-  - se não tinha atualização, é só clicar direto em **"Aplicar tradução"**.
-- O launcher te mostra esses passos na tela.
-
----
-
-## Configurações
-
-No rodapé da barra lateral, em **Configurações**, você pode escolher o **tema** (Sistema,
-Claro ou Escuro) e ligar/desligar a **atualização automática** da tradução.
-
-<p align="center"><img src="imagens/05-configuracoes.png" width="560" alt="Configurações"></p>
-
----
-
-## Perguntas comuns
-
-**O launcher traduz o jogo sozinho?**
-Não. Quem aplica a tradução é a CPDD. O launcher baixa a tradução, entrega para a CPDD e
-organiza tudo. Por isso você precisa da CPDD instalada.
-
-**Ele mexe nos arquivos do jogo?**
-Não. Para restaurar o japonês, ele usa as cópias originais que a própria CPDD guardou, e
-confere cada uma pelo SHA-256 antes de copiar.
-
-**Ele coleta meus dados?**
-Não. Sem coleta, sem telemetria, sem segredos. Ele só fala com o GitHub para baixar a
-tradução. Veja [PRIVACIDADE.md](PRIVACIDADE.md).
-
-**O Windows disse que é de "editor desconhecido".**
-É por não ter assinatura digital paga. Clique em **Mais informações → Executar assim
-mesmo**. Confira o **SHA-256** na release se quiser ter certeza de que baixou o original.
+Sem telemetria: nada sai do seu PC além das consultas públicas ao GitHub para
+baixar as atualizações. Detalhes em [PRIVACIDADE.md](PRIVACIDADE.md).
