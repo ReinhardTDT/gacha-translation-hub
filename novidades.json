@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-19T18:59:32.284Z",
+  "updated_at": "2026-12-19T22:12:29.185Z",
   "entries": [
+    {
+      "game_id": "nte-steam",
+      "game_title": "Neverness to Everness",
+      "accent": "#E24A8B",
+      "tag": "2026.12.19-v1",
+      "name": "Neverness to Everness pt-BR 2026.12.19-v1",
+      "published_at": "2026-12-19T19:24:34Z",
+      "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub.\n\nCobertura desta versão: 46.497 de 101.059 textos (46%).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
+      "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.19-v1",
+      "downloads": 6
+    },
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.19-v4",
+      "name": "2026.12.19 - v4 (modo conservador, 0 ponteiros)",
+      "published_at": "2026-12-19T19:21:39Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v4 (modo conservador)\n\nVersão de diagnóstico para o caso de loop na carga: **nenhum offset muda e nenhum ponteiro é reescrito**.\n\n- 92.925 textos traduzidos; 15.903 registros mantiveram o original porque a tradução não cabe no slot fixo (sem corte).\n- 0 ponteiros reescritos (antes: 207.309).\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `412bfe5a4dac211ce2fc25672f1c1104c73c73ef66524c98359ab3803fe9ff9a`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.192.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → histórico de versões → instalar esta versão.\n\nSe o jogo carregar com esta e travar com a v3, o problema está nos ponteiros remapeados; se travar com todas, não é o pool.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v4",
+      "downloads": 9
+    },
     {
       "game_id": "azur-promilia-jp",
       "game_title": "Azur Promilia",
@@ -10,7 +32,7 @@
       "published_at": "2026-12-19T18:48:01Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v3\n\n- Nenhum corte: quando a tradução não cabe no slot de tamanho fixo, o registro mantém o texto original em vez de ser truncado (0 truncados, antes 5).\n- Mesma base segura da v2: segmento fixo gravado in-place, sem deslocar registros; 207.309 ponteiros reescritos (os mesmos da v3 que funcionou no jogo).\n- 108.828 textos traduzidos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `4fae31b5697f316b16d56ab26d497cdfb6d57434985e5d26a50ebe1c64c2f617`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.378.678 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v3",
-      "downloads": 0
+      "downloads": 8
     },
     {
       "game_id": "nikke-pc",
@@ -21,7 +43,7 @@
       "published_at": "2026-12-19T18:37:08Z",
       "body": "Atualização do pack PT-BR do NIKKE.\n\n- 25.352 textos únicos traduzidos\n- Arquivos repackados no MESMO tamanho do original quando possível (o catálogo do jogo guarda o tamanho de cada arquivo)\n- Aplicador atualizado continua o mesmo: backup e restauração byte a byte\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v2",
-      "downloads": 2
+      "downloads": 3
     },
     {
       "game_id": "nikke-pc",
@@ -44,17 +66,6 @@
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v2\n\n- Remove o caractere de bandeira `🇰` (fora do conjunto de glifos da fonte) que sobrava em \"Crít. Translim. +15%\".\n- Mantém a v1: segmento de tamanho fixo gravado in-place (sem deslocar registros; 207 mil ponteiros reescritos, os mesmos da v3 que funcionou no jogo), 108.828 textos traduzidos, 5 abreviados em slot fixo.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `3f882c36923f31250e880d1bcc7d511ab3f945c654c7f6b659bfd8d53ea87e64`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.379.073 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v2",
       "downloads": 9
-    },
-    {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.19-v1",
-      "name": "2026.12.19 - v1",
-      "published_at": "2026-12-19T14:51:35Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v1\n\n- **Correção**: o segmento de texto de tamanho fixo voltou a ser gravado in-place, sem deslocar registros nem reescrever ponteiros (eram 1,1 milhão na v anterior, agora 207 mil como na v3 que funcionou no jogo). Isso elimina a corrupção de valores que só pareciam ponteiros e quebrava ícones/textos na tela.\n- 108.828 textos traduzidos, 5 abreviados em slot fixo (corte em fim de palavra com \"…\").\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `4c9b32d04337b211980f5d90f98064c47c8986ebeaf33c423f55f510b9e316e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.379.008 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v1",
-      "downloads": 2
     },
     {
       "game_id": "stella-sora-steam",
