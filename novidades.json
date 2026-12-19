@@ -1,0 +1,159 @@
+{
+  "updated_at": "2026-12-19T18:59:32.284Z",
+  "entries": [
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.19-v3",
+      "name": "2026.12.19 - v3",
+      "published_at": "2026-12-19T18:48:01Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v3\n\n- Nenhum corte: quando a tradução não cabe no slot de tamanho fixo, o registro mantém o texto original em vez de ser truncado (0 truncados, antes 5).\n- Mesma base segura da v2: segmento fixo gravado in-place, sem deslocar registros; 207.309 ponteiros reescritos (os mesmos da v3 que funcionou no jogo).\n- 108.828 textos traduzidos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `4fae31b5697f316b16d56ab26d497cdfb6d57434985e5d26a50ebe1c64c2f617`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.378.678 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v3",
+      "downloads": 0
+    },
+    {
+      "game_id": "nikke-pc",
+      "game_title": "GODDESS OF VICTORY: NIKKE",
+      "accent": "#FF6A3D",
+      "tag": "2026.12.19-v2",
+      "name": "NIKKE PT-BR - pack v2 (repack mesmo tamanho)",
+      "published_at": "2026-12-19T18:37:08Z",
+      "body": "Atualização do pack PT-BR do NIKKE.\n\n- 25.352 textos únicos traduzidos\n- Arquivos repackados no MESMO tamanho do original quando possível (o catálogo do jogo guarda o tamanho de cada arquivo)\n- Aplicador atualizado continua o mesmo: backup e restauração byte a byte\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
+      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v2",
+      "downloads": 2
+    },
+    {
+      "game_id": "nikke-pc",
+      "game_title": "GODDESS OF VICTORY: NIKKE",
+      "accent": "#FF6A3D",
+      "tag": "2026.12.19-v1",
+      "name": "NIKKE PT-BR - pack inicial",
+      "published_at": "2026-12-19T17:22:06Z",
+      "body": "Pack inicial de tradução PT-BR do NIKKE para o Gacha Translation Hub.\n\n- 23.852 textos únicos traduzidos (52.268 linhas dos bancos Locale_*)\n- Arquivos: interface, menus, personagens, itens, eventos e os primeiros trechos de história\n- O que ainda não foi traduzido fica em inglês\n- Aplicador: nikke-aplicador.exe (backup e restauração byte-exata dos arquivos originais)\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
+      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v1",
+      "downloads": 4
+    },
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.19-v2",
+      "name": "2026.12.19 - v2",
+      "published_at": "2026-12-19T14:54:31Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v2\n\n- Remove o caractere de bandeira `🇰` (fora do conjunto de glifos da fonte) que sobrava em \"Crít. Translim. +15%\".\n- Mantém a v1: segmento de tamanho fixo gravado in-place (sem deslocar registros; 207 mil ponteiros reescritos, os mesmos da v3 que funcionou no jogo), 108.828 textos traduzidos, 5 abreviados em slot fixo.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `3f882c36923f31250e880d1bcc7d511ab3f945c654c7f6b659bfd8d53ea87e64`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.379.073 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v2",
+      "downloads": 9
+    },
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.19-v1",
+      "name": "2026.12.19 - v1",
+      "published_at": "2026-12-19T14:51:35Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v1\n\n- **Correção**: o segmento de texto de tamanho fixo voltou a ser gravado in-place, sem deslocar registros nem reescrever ponteiros (eram 1,1 milhão na v anterior, agora 207 mil como na v3 que funcionou no jogo). Isso elimina a corrupção de valores que só pareciam ponteiros e quebrava ícones/textos na tela.\n- 108.828 textos traduzidos, 5 abreviados em slot fixo (corte em fim de palavra com \"…\").\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `4c9b32d04337b211980f5d90f98064c47c8986ebeaf33c423f55f510b9e316e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.379.008 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v1",
+      "downloads": 2
+    },
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.18-v2",
+      "name": "Stella Sora pt-BR 2026.12.18-v2",
+      "published_at": "2026-12-18T16:57:40Z",
+      "body": "Pack 0.35.0: 127.219 textos (16 bundles). Termo do passe renomeado: \"Concessão\" agora aparece como \"Passe\". Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos).",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v2",
+      "downloads": 6
+    },
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.18-v1",
+      "name": "Stella Sora pt-BR 2026.12.18-v1",
+      "published_at": "2026-12-18T12:45:16Z",
+      "body": "Pack 0.34.0: 127.219 textos (16 bundles). Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos). Aplicador atualizado com correção de robustez na detecção do jogo aberto.",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v1",
+      "downloads": 4
+    },
+    {
+      "game_id": "blue-archive-steam",
+      "game_title": "Blue Archive",
+      "accent": "#2D9CDB",
+      "tag": "v0.1.4",
+      "name": "Blue Archive PT-BR v0.1.4",
+      "published_at": "2026-12-18T09:48:21Z",
+      "body": "# Blue Archive PT-BR v0.1.4\n\nCorreção do botão Auto da batalha: o rótulo volta a caber no quadro.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.4: 275.376 strings.\n- `Auto` (LocalizeDBSchema, botão da batalha): \"Automático\" → **\"AUTO\"**. O texto longo estourava o quadro do botão e sobrepunha o ícone ao lado.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n- Texturas locais com a mesma troca refeitas a partir dos originais: 0 pixels fora das caixas nas 9 texturas.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  4B949A3A0457DE6D64313D8F8F58DD3B4C2A4FA42810307BF0BAFCEB0BDF8155\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
+      "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.4",
+      "downloads": 5
+    },
+    {
+      "game_id": "blue-archive-steam",
+      "game_title": "Blue Archive",
+      "accent": "#2D9CDB",
+      "tag": "v0.1.3",
+      "name": "Blue Archive PT-BR v0.1.3",
+      "published_at": "2026-12-18T02:22:04Z",
+      "body": "# Blue Archive PT-BR v0.1.3\n\nAjustes de rótulos da Caixa de Correio: textos mais curtos para caber nos quadros da interface.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.3: 275.376 strings.\n- `Receipt History`: \"Histórico de Recebimento\" → **\"Histórico\"** (o texto antigo passava do quadro lateral).\n- `Unclaimed`: \"Não reivindicado\" → **\"Não coletado\"**.\n\n## O que não muda\n\n- Títulos e remetentes dos e-mails (\"Schale's Gift has arrived!\", \"Maintenance Complete!\", \"From Schale\") vêm do servidor e não passam pelo banco do jogo.\n- A data do recibo é formatada pelo próprio cliente no padrão inglês.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  E6ECDF4F88A9FA4F87EBD9C1EB4DBF450F30E178EE49BEE67D321BB6D9185E86\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
+      "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.3",
+      "downloads": 2
+    },
+    {
+      "game_id": "blue-archive-steam",
+      "game_title": "Blue Archive",
+      "accent": "#2D9CDB",
+      "tag": "v0.1.2",
+      "name": "Blue Archive PT-BR v0.1.2",
+      "published_at": "2026-12-17T17:09:18Z",
+      "body": "# Blue Archive PT-BR v0.1.2\n\nFechamento da tradução do dicionário: 3 textos que estavam em inglês foram traduzidos e 18 strings com estrutura divergente do original foram corrigidas.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.2: 275.376 strings (antes 275.373).\n- Traduzidos os 3 textos restantes que faziam sentido: '― Millennium's most stunning, delicate beauty.', 'Are you sure? We have no idea where in Trinity she might be...' e 'must reveal an incredible side of herself while at sea!'. Uma string sem conteúdo linguístico (`I I I ... #n ...`) e uma mensagem de chat entre colchetes (`[ikusa007: ...]`, token protegido) seguem em inglês de propósito.\n- Corrigidas 18 strings com divergência de estrutura: quebras de linha faltando/sobrando, prefixos de lixo (`}\\n`, `.\\n`, `,\\n`, `\\\\n` literal) e um caso de `{0}`/`{1}` invertidos.\n\n## Validação feita antes da publicação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 com estrutura inválida.\n- Apply em cópia isolada do `ExcelDB.db`: 337.078 campos traduzidos em 17 tabelas; CRC32 final 0x3e1d0375 igual ao do catálogo do jogo; SQLCipher lê o banco; reapply idempotente; restore byte a byte ao SHA-256 original.\n\n## Como usar\n\nAbra o Gacha Translation Hub, selecione **Blue Archive**, feche o jogo e clique em **Instalar tradução** (se já tinha versão anterior, clique de novo para reaplicar). Para desfazer, use **Restaurar original**.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  EA7F4936B5D94F2EEB7E5478CC70ECFCE370AF7E0B1A594F45C0378113AD995E\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
+      "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.2",
+      "downloads": 6
+    },
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.15-v23",
+      "name": "Stella Sora pt-BR 2026.12.15-v23",
+      "published_at": "2026-12-17T04:12:59Z",
+      "body": "Pack 0.23.0: 29762 textos. Skill avancou para 1093/1522 (lotes valores_quick40/41; restam 429 valores unicos). global com 8525 valores.",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.15-v23",
+      "downloads": 6
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.15",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.15",
+      "published_at": "2026-12-16T09:59:03Z",
+      "body": "Tradução pt-BR pelo Gacha Translation Hub — revisão completa de português europeu.\n\nO que esta versão corrige:\n- Passe automático de PT-PT para PT-BR em 4.188 entradas: tratamento por \"tu\" convertido para \"você\" (presente, pretérito, imperfeito, condicional, futuro, subjuntivo, imperativo e infinitivo pessoal), possessivos e pronomes (teu/tua/teus/tuas/contigo/ti), ênclise europeia virou próclise brasileira (diz-me -> me diz) e \"estar a + infinitivo\" virou gerúndio.\n- Falas arcaicas de \"vós\" convertidas: \"Fazei o que crerdes... vireis a mim\" -> \"Façam o que acreditam... virão a mim\"; \"ide em frente e salvai o meu povo. Sereis chamados\" -> \"vão em frente e salvem o meu povo. Serão chamados\"; \"testemunhastes\", \"recebestes\", \"crerdes\", \"estais\", \"sois\", \"dize\", \"encontrareis\".\n- Vocabulário de Portugal trocado: \"saias\" (Outskirts) -> Arredores; \"sítio\" -> lugar/local; facto/factor -> fato/fator; espectáculo -> espetáculo; cobarde -> covarde; rapariga -> garota; insecto -> inseto; exacto -> exato; desporto -> esporte; comboio -> trem; ecrã -> tela; camião -> caminhão; táctica -> tática; adoptar -> adotar; constipação -> resfriado; camisolas -> suéteres; tramado -> ferrado; giro/giros -> fofo/fofos; \"te apanhar\" -> \"te pegar\"; \"porque é que\" -> \"por que\"; \"pois não?\" -> \"né?\".\n- \"Turnos\" corrigidos: cartas e efeitos que diziam \"gira\" no lugar de turno agora mostram \"turno/turnos\" (\"Por 3 turnos\", \"Cada 4 turnos\").\n- Mantém tudo das anteriores: tela inicial \"TOQUE P/ JOGAR\" e \"Reparar Recursos\" no executável, 37 imagens com texto, banco KO editado, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento.\n- Cobertura no banco: 53.919/115.669 registros (46,6%) — o arquivo tem tamanho fixo e o orçamento é gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.15",
+      "downloads": 5
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.14",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.14",
+      "published_at": "2026-12-16T06:36:06Z",
+      "body": "Tradução pt-BR pelo Gacha Translation Hub — tela inicial traduzida no executável.\n\nO que esta versão corrige:\n- Tela inicial em português: \"TOUCH TO START\" vira \"TOQUE P/ JOGAR\" e o botão \"Repair Resources\" vira \"Reparar Recursos\". Essas strings vivem criptografadas (XOR 0x5A) dentro do ssr-stove-shield.exe — o aplicador agora aplica o patch de mesmo tamanho no executável, com backup do original no Hub e restauração pelo botão Restaurar, como os demais arquivos.\n- Strings da janela do patcher traduzidas no mesmo formato: \"Verificando o patch\", \"Coletando dados de atualização...\", \"Verificando recursos\", \"Procurando alvos de download\", mensagem de reparo e \"Continuar\".\n- Mantém tudo das anteriores: descrições de evento, Patente de Capitão, estatísticas detalhadas, ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento, itens do catálogo em português, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), 37 imagens com texto e o banco KO editado.\n- Cobertura no banco: 52.968/115.669 registros (45,8%) — o arquivo tem tamanho fixo e o orçamento segue gasto primeiro em telas e cartas; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.14",
+      "downloads": 6
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.13",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.13",
+      "published_at": "2026-12-16T05:37:18Z",
+      "body": "Tradução pt-BR pelo Gacha Translation Hub — varredura de glossário nas descrições.\n\nO que esta versão corrige:\n- Inglês residual removido das traduções aceitas: Skill vira Habilidade, Cost vira Custo, Ally/Allies viram Aliado/Aliados, Basic vira Básica, Passive vira Passiva, Gain vira Ganho, Exhaust vira Esgotar, Increase vira Aumento, Turn Draw vira Compra do Turno (\"Turn-\" vira \"Turno-\"). Varredura no dicionário: zero ocorrências dessas palavras em inglês fora de tokens.\n- Concordância e resíduos corrigidos: \"uma carta\" (era \"um carta\"), \"designado\" (era \"atribuído\"), registro/atual/direto/correto/fato/trem no lugar de registo/actual/directo/correcto/facto/comboio, \"comprada\" para Drawn.\n- Mantém tudo das anteriores: descrições de evento, estatísticas detalhadas, Patente de Capitão, ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento, itens do catálogo em português, cartas completas com o glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), tela inicial \"TOQUE P/ JOGAR\" e as 37 imagens com texto.\n- Cobertura no banco: 52.968/115.669 registros (45,8%) — o arquivo tem tamanho fixo e o orçamento segue gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Após atualização do jogo pela STOVE, feche o jogo e clique em Aplicar tradução de novo.\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.13",
+      "downloads": 2
+    }
+  ]
+}
