@@ -1,0 +1,47 @@
+{
+    "per_game":  3,
+    "games":  [
+                  {
+                      "id":  "azur-promilia-jp",
+                      "title":  "Azur Promilia",
+                      "accent":  "#3B82F6",
+                      "repo":  "ReinhardTDT/azur-promilia-ptbr"
+                  },
+                  {
+                      "id":  "pgr-steam",
+                      "title":  "Punishing: Gray Raven",
+                      "accent":  "#6D72F6",
+                      "repo":  "ReinhardTDT/pgr-ptbr"
+                  },
+                  {
+                      "id":  "nte-steam",
+                      "title":  "Neverness to Everness",
+                      "accent":  "#E24A8B",
+                      "repo":  "ReinhardTDT/nte-ptbr"
+                  },
+                  {
+                      "id":  "stella-sora-steam",
+                      "title":  "Stella Sora",
+                      "accent":  "#2DD4BF",
+                      "repo":  "ReinhardTDT/stella-sora-ptbr"
+                  },
+                  {
+                      "id":  "chaos-zero-nightmare",
+                      "title":  "Chaos Zero Nightmare",
+                      "accent":  "#F59E0B",
+                      "repo":  "ReinhardTDT/czn-ptbr"
+                  },
+                  {
+                      "id":  "blue-archive-steam",
+                      "title":  "Blue Archive",
+                      "accent":  "#2D9CDB",
+                      "repo":  "ReinhardTDT/blue-archive-ptbr"
+                  },
+                  {
+                      "id":  "nikke-pc",
+                      "title":  "GODDESS OF VICTORY: NIKKE",
+                      "accent":  "#FF6A3D",
+                      "repo":  "ReinhardTDT/nikke-ptbr"
+                  }
+              ]
+}
