@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T13:22:57.098Z",
+  "updated_at": "2026-12-20T18:26:42.615Z",
   "entries": [
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.20-v2",
+      "name": "2026.12.20 - v2 (nomes CN corrigidos)",
+      "published_at": "2026-12-20T14:10:47Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v2\n\n- Nomes próprios em chinês dentro dos textos PT substituídos pelos nomes aprovados: 新芽山谷 → Vale dos Brotos, 弗利斯 → Fleece, 源千代 → Chiyo, 法兰塔 → Faranta, 阿比 → Abby, 寒悠悠 → Xiaoyu, entre outros (93 substituições; 41 recusadas por não caberem no slot).\n- 108.781 textos traduzidos, 47 mantidos no original, 0 truncados, 0 ponteiros reescritos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `70d12d3afe019b73cae1f232c252b465b16cd1391b15364a9cab897bf111c6e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.072.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v2",
+      "downloads": 15
+    },
     {
       "game_id": "azur-promilia-jp",
       "game_title": "Azur Promilia",
@@ -10,7 +21,7 @@
       "published_at": "2026-12-20T05:49:14Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v1\n\nCobertura praticamente completa no modo seguro (100% in-place, sem deslocar offsets nem reescrever ponteiros).\n\n- **108.781 textos traduzidos** (de 108.828 casados); apenas 47 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `89c8f713791987807b292aa17ba33726701eb95457687dba337f19f56f437638`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.073.104 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 7
+      "downloads": 9
     },
     {
       "game_id": "stella-sora-steam",
@@ -46,26 +57,15 @@
       "downloads": 9
     },
     {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.19-v4",
-      "name": "2026.12.19 - v4 (modo conservador, 0 ponteiros)",
-      "published_at": "2026-12-19T19:21:39Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v4 (modo conservador)\n\nVersão de diagnóstico para o caso de loop na carga: **nenhum offset muda e nenhum ponteiro é reescrito**.\n\n- 92.925 textos traduzidos; 15.903 registros mantiveram o original porque a tradução não cabe no slot fixo (sem corte).\n- 0 ponteiros reescritos (antes: 207.309).\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `412bfe5a4dac211ce2fc25672f1c1104c73c73ef66524c98359ab3803fe9ff9a`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.192.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → histórico de versões → instalar esta versão.\n\nSe o jogo carregar com esta e travar com a v3, o problema está nos ponteiros remapeados; se travar com todas, não é o pool.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v4",
-      "downloads": 11
-    },
-    {
       "game_id": "nikke-pc",
       "game_title": "GODDESS OF VICTORY: NIKKE",
       "accent": "#FF6A3D",
       "tag": "2026.12.19-v2",
       "name": "NIKKE PT-BR - pack v2 (repack mesmo tamanho)",
       "published_at": "2026-12-19T18:37:08Z",
-      "body": "Atualização do pack PT-BR do NIKKE.\n\n- 25.352 textos únicos traduzidos\n- Arquivos repackados no MESMO tamanho do original quando possível (o catálogo do jogo guarda o tamanho de cada arquivo)\n- Aplicador atualizado continua o mesmo: backup e restauração byte a byte\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
+      "body": "Atualização do pack PT-BR do NIKKE.\n\n- 25.352 textos únicos traduzidos\n- Aplicador novo: instala um proxy do sqlite3.dll que serve os bancos traduzidos sem alterar os arquivos assinados do jogo (restauração completa pelo Hub)\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v2",
-      "downloads": 4
+      "downloads": 2
     },
     {
       "game_id": "nikke-pc",
@@ -109,7 +109,7 @@
       "published_at": "2026-12-18T09:48:21Z",
       "body": "# Blue Archive PT-BR v0.1.4\n\nCorreção do botão Auto da batalha: o rótulo volta a caber no quadro.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.4: 275.376 strings.\n- `Auto` (LocalizeDBSchema, botão da batalha): \"Automático\" → **\"AUTO\"**. O texto longo estourava o quadro do botão e sobrepunha o ícone ao lado.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n- Texturas locais com a mesma troca refeitas a partir dos originais: 0 pixels fora das caixas nas 9 texturas.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  4B949A3A0457DE6D64313D8F8F58DD3B4C2A4FA42810307BF0BAFCEB0BDF8155\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.4",
-      "downloads": 6
+      "downloads": 8
     },
     {
       "game_id": "blue-archive-steam",
@@ -142,7 +142,7 @@
       "published_at": "2026-12-16T09:59:03Z",
       "body": "Tradução pt-BR pelo Gacha Translation Hub — revisão completa de português europeu.\n\nO que esta versão corrige:\n- Passe automático de PT-PT para PT-BR em 4.188 entradas: tratamento por \"tu\" convertido para \"você\" (presente, pretérito, imperfeito, condicional, futuro, subjuntivo, imperativo e infinitivo pessoal), possessivos e pronomes (teu/tua/teus/tuas/contigo/ti), ênclise europeia virou próclise brasileira (diz-me -> me diz) e \"estar a + infinitivo\" virou gerúndio.\n- Falas arcaicas de \"vós\" convertidas: \"Fazei o que crerdes... vireis a mim\" -> \"Façam o que acreditam... virão a mim\"; \"ide em frente e salvai o meu povo. Sereis chamados\" -> \"vão em frente e salvem o meu povo. Serão chamados\"; \"testemunhastes\", \"recebestes\", \"crerdes\", \"estais\", \"sois\", \"dize\", \"encontrareis\".\n- Vocabulário de Portugal trocado: \"saias\" (Outskirts) -> Arredores; \"sítio\" -> lugar/local; facto/factor -> fato/fator; espectáculo -> espetáculo; cobarde -> covarde; rapariga -> garota; insecto -> inseto; exacto -> exato; desporto -> esporte; comboio -> trem; ecrã -> tela; camião -> caminhão; táctica -> tática; adoptar -> adotar; constipação -> resfriado; camisolas -> suéteres; tramado -> ferrado; giro/giros -> fofo/fofos; \"te apanhar\" -> \"te pegar\"; \"porque é que\" -> \"por que\"; \"pois não?\" -> \"né?\".\n- \"Turnos\" corrigidos: cartas e efeitos que diziam \"gira\" no lugar de turno agora mostram \"turno/turnos\" (\"Por 3 turnos\", \"Cada 4 turnos\").\n- Mantém tudo das anteriores: tela inicial \"TOQUE P/ JOGAR\" e \"Reparar Recursos\" no executável, 37 imagens com texto, banco KO editado, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento.\n- Cobertura no banco: 53.919/115.669 registros (46,6%) — o arquivo tem tamanho fixo e o orçamento é gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.15",
-      "downloads": 5
+      "downloads": 9
     },
     {
       "game_id": "chaos-zero-nightmare",
