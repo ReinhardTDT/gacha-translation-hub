@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-19T22:12:29.185Z",
+  "updated_at": "2026-12-20T01:00:34.212Z",
   "entries": [
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.19-v5",
+      "name": "2026.12.19 - v5 (105.419 textos, 0 ponteiros)",
+      "published_at": "2026-12-20T00:55:14Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v5\n\nCobertura recuperada mantendo o modo 100% in-place (o que resolveu o loop de carregamento).\n\n- **105.419 textos traduzidos** (antes 92.925 na v4); 3.409 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `1d5bb1264a75389d6deaf70ca3f5b88af6b76fc70695926a4251830840428f82`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.905.027 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v5",
+      "downloads": 0
+    },
     {
       "game_id": "nte-steam",
       "game_title": "Neverness to Everness",
@@ -21,7 +32,7 @@
       "published_at": "2026-12-19T19:21:39Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v4 (modo conservador)\n\nVersão de diagnóstico para o caso de loop na carga: **nenhum offset muda e nenhum ponteiro é reescrito**.\n\n- 92.925 textos traduzidos; 15.903 registros mantiveram o original porque a tradução não cabe no slot fixo (sem corte).\n- 0 ponteiros reescritos (antes: 207.309).\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `412bfe5a4dac211ce2fc25672f1c1104c73c73ef66524c98359ab3803fe9ff9a`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.192.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → histórico de versões → instalar esta versão.\n\nSe o jogo carregar com esta e travar com a v3, o problema está nos ponteiros remapeados; se travar com todas, não é o pool.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v4",
-      "downloads": 9
+      "downloads": 11
     },
     {
       "game_id": "azur-promilia-jp",
@@ -55,17 +66,6 @@
       "body": "Pack inicial de tradução PT-BR do NIKKE para o Gacha Translation Hub.\n\n- 23.852 textos únicos traduzidos (52.268 linhas dos bancos Locale_*)\n- Arquivos: interface, menus, personagens, itens, eventos e os primeiros trechos de história\n- O que ainda não foi traduzido fica em inglês\n- Aplicador: nikke-aplicador.exe (backup e restauração byte-exata dos arquivos originais)\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v1",
       "downloads": 4
-    },
-    {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.19-v2",
-      "name": "2026.12.19 - v2",
-      "published_at": "2026-12-19T14:54:31Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v2\n\n- Remove o caractere de bandeira `🇰` (fora do conjunto de glifos da fonte) que sobrava em \"Crít. Translim. +15%\".\n- Mantém a v1: segmento de tamanho fixo gravado in-place (sem deslocar registros; 207 mil ponteiros reescritos, os mesmos da v3 que funcionou no jogo), 108.828 textos traduzidos, 5 abreviados em slot fixo.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `3f882c36923f31250e880d1bcc7d511ab3f945c654c7f6b659bfd8d53ea87e64`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.379.073 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v2",
-      "downloads": 9
     },
     {
       "game_id": "stella-sora-steam",
