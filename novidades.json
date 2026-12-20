@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-20T01:00:34.212Z",
+  "updated_at": "2026-12-20T06:24:15.322Z",
   "entries": [
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.20-v1",
+      "name": "2026.12.20 - v1 (108.781 textos, 0 ponteiros)",
+      "published_at": "2026-12-20T05:49:14Z",
+      "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v1\n\nCobertura praticamente completa no modo seguro (100% in-place, sem deslocar offsets nem reescrever ponteiros).\n\n- **108.781 textos traduzidos** (de 108.828 casados); apenas 47 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `89c8f713791987807b292aa17ba33726701eb95457687dba337f19f56f437638`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.073.104 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v1",
+      "downloads": 3
+    },
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.20-v1",
+      "name": "Stella Sora pt-BR 2026.12.20-v1",
+      "published_at": "2026-12-20T04:07:14Z",
+      "body": "Pack 0.51.0: 127.217 textos (16 bundles). Correcao importante: identificadores de camada de UI do AllEnum.lua nao sao mais traduzidos (o convite do Heartlink volta a abrir). Tabelas do jogo 100% e dialogos em Lua 100%.",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.20-v1",
+      "downloads": 5
+    },
     {
       "game_id": "azur-promilia-jp",
       "game_title": "Azur Promilia",
@@ -10,7 +32,7 @@
       "published_at": "2026-12-20T00:55:14Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v5\n\nCobertura recuperada mantendo o modo 100% in-place (o que resolveu o loop de carregamento).\n\n- **105.419 textos traduzidos** (antes 92.925 na v4); 3.409 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `1d5bb1264a75389d6deaf70ca3f5b88af6b76fc70695926a4251830840428f82`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.905.027 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v5",
-      "downloads": 0
+      "downloads": 10
     },
     {
       "game_id": "nte-steam",
@@ -21,7 +43,7 @@
       "published_at": "2026-12-19T19:24:34Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub.\n\nCobertura desta versão: 46.497 de 101.059 textos (46%).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.19-v1",
-      "downloads": 6
+      "downloads": 9
     },
     {
       "game_id": "azur-promilia-jp",
@@ -35,17 +57,6 @@
       "downloads": 11
     },
     {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.19-v3",
-      "name": "2026.12.19 - v3",
-      "published_at": "2026-12-19T18:48:01Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v3\n\n- Nenhum corte: quando a tradução não cabe no slot de tamanho fixo, o registro mantém o texto original em vez de ser truncado (0 truncados, antes 5).\n- Mesma base segura da v2: segmento fixo gravado in-place, sem deslocar registros; 207.309 ponteiros reescritos (os mesmos da v3 que funcionou no jogo).\n- 108.828 textos traduzidos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `4fae31b5697f316b16d56ab26d497cdfb6d57434985e5d26a50ebe1c64c2f617`\n- Patch: `sz51p396.pt-BR.patch.gz` (15.378.678 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v3",
-      "downloads": 8
-    },
-    {
       "game_id": "nikke-pc",
       "game_title": "GODDESS OF VICTORY: NIKKE",
       "accent": "#FF6A3D",
@@ -54,7 +65,7 @@
       "published_at": "2026-12-19T18:37:08Z",
       "body": "Atualização do pack PT-BR do NIKKE.\n\n- 25.352 textos únicos traduzidos\n- Arquivos repackados no MESMO tamanho do original quando possível (o catálogo do jogo guarda o tamanho de cada arquivo)\n- Aplicador atualizado continua o mesmo: backup e restauração byte a byte\n- Selecione INGLÊS no jogo para ver o português\n- O NIKKE usa anticheat de kernel (ACE): use por sua conta e risco\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.19-v2",
-      "downloads": 3
+      "downloads": 4
     },
     {
       "game_id": "nikke-pc",
@@ -76,7 +87,7 @@
       "published_at": "2026-12-18T16:57:40Z",
       "body": "Pack 0.35.0: 127.219 textos (16 bundles). Termo do passe renomeado: \"Concessão\" agora aparece como \"Passe\". Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos).",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v2",
-      "downloads": 6
+      "downloads": 7
     },
     {
       "game_id": "stella-sora-steam",
@@ -87,7 +98,7 @@
       "published_at": "2026-12-18T12:45:16Z",
       "body": "Pack 0.34.0: 127.219 textos (16 bundles). Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos). Aplicador atualizado com correção de robustez na detecção do jogo aberto.",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v1",
-      "downloads": 4
+      "downloads": 5
     },
     {
       "game_id": "blue-archive-steam",
@@ -120,17 +131,6 @@
       "published_at": "2026-12-17T17:09:18Z",
       "body": "# Blue Archive PT-BR v0.1.2\n\nFechamento da tradução do dicionário: 3 textos que estavam em inglês foram traduzidos e 18 strings com estrutura divergente do original foram corrigidas.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.2: 275.376 strings (antes 275.373).\n- Traduzidos os 3 textos restantes que faziam sentido: '― Millennium's most stunning, delicate beauty.', 'Are you sure? We have no idea where in Trinity she might be...' e 'must reveal an incredible side of herself while at sea!'. Uma string sem conteúdo linguístico (`I I I ... #n ...`) e uma mensagem de chat entre colchetes (`[ikusa007: ...]`, token protegido) seguem em inglês de propósito.\n- Corrigidas 18 strings com divergência de estrutura: quebras de linha faltando/sobrando, prefixos de lixo (`}\\n`, `.\\n`, `,\\n`, `\\\\n` literal) e um caso de `{0}`/`{1}` invertidos.\n\n## Validação feita antes da publicação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 com estrutura inválida.\n- Apply em cópia isolada do `ExcelDB.db`: 337.078 campos traduzidos em 17 tabelas; CRC32 final 0x3e1d0375 igual ao do catálogo do jogo; SQLCipher lê o banco; reapply idempotente; restore byte a byte ao SHA-256 original.\n\n## Como usar\n\nAbra o Gacha Translation Hub, selecione **Blue Archive**, feche o jogo e clique em **Instalar tradução** (se já tinha versão anterior, clique de novo para reaplicar). Para desfazer, use **Restaurar original**.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  EA7F4936B5D94F2EEB7E5478CC70ECFCE370AF7E0B1A594F45C0378113AD995E\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.2",
-      "downloads": 6
-    },
-    {
-      "game_id": "stella-sora-steam",
-      "game_title": "Stella Sora",
-      "accent": "#2DD4BF",
-      "tag": "2026.12.15-v23",
-      "name": "Stella Sora pt-BR 2026.12.15-v23",
-      "published_at": "2026-12-17T04:12:59Z",
-      "body": "Pack 0.23.0: 29762 textos. Skill avancou para 1093/1522 (lotes valores_quick40/41; restam 429 valores unicos). global com 8525 valores.",
-      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.15-v23",
       "downloads": 6
     },
     {
