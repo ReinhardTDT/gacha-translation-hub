@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T06:24:15.322Z",
+  "updated_at": "2026-12-20T13:22:57.098Z",
   "entries": [
     {
       "game_id": "azur-promilia-jp",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-20T05:49:14Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v1\n\nCobertura praticamente completa no modo seguro (100% in-place, sem deslocar offsets nem reescrever ponteiros).\n\n- **108.781 textos traduzidos** (de 108.828 casados); apenas 47 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `89c8f713791987807b292aa17ba33726701eb95457687dba337f19f56f437638`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.073.104 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 3
+      "downloads": 7
     },
     {
       "game_id": "stella-sora-steam",
@@ -109,7 +109,7 @@
       "published_at": "2026-12-18T09:48:21Z",
       "body": "# Blue Archive PT-BR v0.1.4\n\nCorreção do botão Auto da batalha: o rótulo volta a caber no quadro.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.4: 275.376 strings.\n- `Auto` (LocalizeDBSchema, botão da batalha): \"Automático\" → **\"AUTO\"**. O texto longo estourava o quadro do botão e sobrepunha o ícone ao lado.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n- Texturas locais com a mesma troca refeitas a partir dos originais: 0 pixels fora das caixas nas 9 texturas.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  4B949A3A0457DE6D64313D8F8F58DD3B4C2A4FA42810307BF0BAFCEB0BDF8155\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.4",
-      "downloads": 5
+      "downloads": 6
     },
     {
       "game_id": "blue-archive-steam",
