@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20T18:26:42.615Z",
+  "updated_at": "2026-12-20T22:26:48.029Z",
   "entries": [
+    {
+      "game_id": "blue-archive-steam",
+      "game_title": "Blue Archive",
+      "accent": "#2D9CDB",
+      "tag": "v0.1.5",
+      "name": "Blue Archive PT-BR v0.1.5 (DB + Imagens)",
+      "published_at": "2026-12-20T21:47:40Z",
+      "body": "Tradução pt-BR completa: textos do DB (SQLCipher) + textos em imagens/UI.\\n\\nO aplicador agora aplica automaticamente tanto o banco de dados quanto as imagens do jogo. Boxes expandidos para textos mais longos. Traduções abreviadas para caber nas caixas.\\n\\nInstalação via Gacha Translation Hub ou manual: ba-aplicador apply <pasta do jogo> <pack.zip> <pasta de backup>\\n\\nRequer Blue Archive (Steam).",
+      "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.5",
+      "downloads": 2
+    },
     {
       "game_id": "azur-promilia-jp",
       "game_title": "Azur Promilia",
@@ -10,7 +21,7 @@
       "published_at": "2026-12-20T14:10:47Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v2\n\n- Nomes próprios em chinês dentro dos textos PT substituídos pelos nomes aprovados: 新芽山谷 → Vale dos Brotos, 弗利斯 → Fleece, 源千代 → Chiyo, 法兰塔 → Faranta, 阿比 → Abby, 寒悠悠 → Xiaoyu, entre outros (93 substituições; 41 recusadas por não caberem no slot).\n- 108.781 textos traduzidos, 47 mantidos no original, 0 truncados, 0 ponteiros reescritos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `70d12d3afe019b73cae1f232c252b465b16cd1391b15364a9cab897bf111c6e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.072.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 15
+      "downloads": 17
     },
     {
       "game_id": "azur-promilia-jp",
@@ -32,7 +43,7 @@
       "published_at": "2026-12-20T04:07:14Z",
       "body": "Pack 0.51.0: 127.217 textos (16 bundles). Correcao importante: identificadores de camada de UI do AllEnum.lua nao sao mais traduzidos (o convite do Heartlink volta a abrir). Tabelas do jogo 100% e dialogos em Lua 100%.",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 5
+      "downloads": 6
     },
     {
       "game_id": "azur-promilia-jp",
@@ -121,17 +132,6 @@
       "body": "# Blue Archive PT-BR v0.1.3\n\nAjustes de rótulos da Caixa de Correio: textos mais curtos para caber nos quadros da interface.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.3: 275.376 strings.\n- `Receipt History`: \"Histórico de Recebimento\" → **\"Histórico\"** (o texto antigo passava do quadro lateral).\n- `Unclaimed`: \"Não reivindicado\" → **\"Não coletado\"**.\n\n## O que não muda\n\n- Títulos e remetentes dos e-mails (\"Schale's Gift has arrived!\", \"Maintenance Complete!\", \"From Schale\") vêm do servidor e não passam pelo banco do jogo.\n- A data do recibo é formatada pelo próprio cliente no padrão inglês.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  E6ECDF4F88A9FA4F87EBD9C1EB4DBF450F30E178EE49BEE67D321BB6D9185E86\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.3",
       "downloads": 2
-    },
-    {
-      "game_id": "blue-archive-steam",
-      "game_title": "Blue Archive",
-      "accent": "#2D9CDB",
-      "tag": "v0.1.2",
-      "name": "Blue Archive PT-BR v0.1.2",
-      "published_at": "2026-12-17T17:09:18Z",
-      "body": "# Blue Archive PT-BR v0.1.2\n\nFechamento da tradução do dicionário: 3 textos que estavam em inglês foram traduzidos e 18 strings com estrutura divergente do original foram corrigidas.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.2: 275.376 strings (antes 275.373).\n- Traduzidos os 3 textos restantes que faziam sentido: '― Millennium's most stunning, delicate beauty.', 'Are you sure? We have no idea where in Trinity she might be...' e 'must reveal an incredible side of herself while at sea!'. Uma string sem conteúdo linguístico (`I I I ... #n ...`) e uma mensagem de chat entre colchetes (`[ikusa007: ...]`, token protegido) seguem em inglês de propósito.\n- Corrigidas 18 strings com divergência de estrutura: quebras de linha faltando/sobrando, prefixos de lixo (`}\\n`, `.\\n`, `,\\n`, `\\\\n` literal) e um caso de `{0}`/`{1}` invertidos.\n\n## Validação feita antes da publicação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 com estrutura inválida.\n- Apply em cópia isolada do `ExcelDB.db`: 337.078 campos traduzidos em 17 tabelas; CRC32 final 0x3e1d0375 igual ao do catálogo do jogo; SQLCipher lê o banco; reapply idempotente; restore byte a byte ao SHA-256 original.\n\n## Como usar\n\nAbra o Gacha Translation Hub, selecione **Blue Archive**, feche o jogo e clique em **Instalar tradução** (se já tinha versão anterior, clique de novo para reaplicar). Para desfazer, use **Restaurar original**.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  EA7F4936B5D94F2EEB7E5478CC70ECFCE370AF7E0B1A594F45C0378113AD995E\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
-      "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.2",
-      "downloads": 6
     },
     {
       "game_id": "chaos-zero-nightmare",
