@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:26:48.029Z",
+  "updated_at": "2026-12-21T02:09:56.682Z",
   "entries": [
     {
       "game_id": "blue-archive-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-20T21:47:40Z",
       "body": "Tradução pt-BR completa: textos do DB (SQLCipher) + textos em imagens/UI.\\n\\nO aplicador agora aplica automaticamente tanto o banco de dados quanto as imagens do jogo. Boxes expandidos para textos mais longos. Traduções abreviadas para caber nas caixas.\\n\\nInstalação via Gacha Translation Hub ou manual: ba-aplicador apply <pasta do jogo> <pack.zip> <pasta de backup>\\n\\nRequer Blue Archive (Steam).",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.5",
-      "downloads": 2
+      "downloads": 4
     },
     {
       "game_id": "azur-promilia-jp",
@@ -21,7 +21,7 @@
       "published_at": "2026-12-20T14:10:47Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v2\n\n- Nomes próprios em chinês dentro dos textos PT substituídos pelos nomes aprovados: 新芽山谷 → Vale dos Brotos, 弗利斯 → Fleece, 源千代 → Chiyo, 法兰塔 → Faranta, 阿比 → Abby, 寒悠悠 → Xiaoyu, entre outros (93 substituições; 41 recusadas por não caberem no slot).\n- 108.781 textos traduzidos, 47 mantidos no original, 0 truncados, 0 ponteiros reescritos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `70d12d3afe019b73cae1f232c252b465b16cd1391b15364a9cab897bf111c6e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.072.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 17
+      "downloads": 19
     },
     {
       "game_id": "azur-promilia-jp",
@@ -65,7 +65,7 @@
       "published_at": "2026-12-19T19:24:34Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub.\n\nCobertura desta versão: 46.497 de 101.059 textos (46%).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.19-v1",
-      "downloads": 9
+      "downloads": 13
     },
     {
       "game_id": "nikke-pc",
