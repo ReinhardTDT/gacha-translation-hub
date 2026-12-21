@@ -4,7 +4,9 @@ name: Novidades
 # Assim a cota da API do GitHub é gasta uma vez pelo robô, não por jogador.
 on:
   schedule:
-    - cron: "17 * * * *"
+    # A cada 10 min: o GitHub atrasa muito execução agendada, e feed velho
+    # esconde pack novo (a aba Novidades ignora feed com mais de 2 h).
+    - cron: "*/10 * * * *"
   workflow_dispatch:
 
 permissions:

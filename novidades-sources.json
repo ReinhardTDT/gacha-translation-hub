@@ -42,6 +42,12 @@
                       "title":  "GODDESS OF VICTORY: NIKKE",
                       "accent":  "#FF6A3D",
                       "repo":  "ReinhardTDT/nikke-ptbr"
+                  },
+                  {
+                      "id":  "brown-dust-2-pc",
+                      "title":  "Brown Dust 2",
+                      "accent":  "#C084FC",
+                      "repo":  "ReinhardTDT/browndust2-ptbr"
                   }
               ]
 }
