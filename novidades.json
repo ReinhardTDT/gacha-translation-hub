@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:09:56.682Z",
+  "updated_at": "2026-12-21T08:58:47.138Z",
   "entries": [
     {
       "game_id": "blue-archive-steam",
@@ -98,7 +98,7 @@
       "published_at": "2026-12-18T16:57:40Z",
       "body": "Pack 0.35.0: 127.219 textos (16 bundles). Termo do passe renomeado: \"Concessão\" agora aparece como \"Passe\". Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos).",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v2",
-      "downloads": 7
+      "downloads": 9
     },
     {
       "game_id": "stella-sora-steam",
@@ -109,7 +109,7 @@
       "published_at": "2026-12-18T12:45:16Z",
       "body": "Pack 0.34.0: 127.219 textos (16 bundles). Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos). Aplicador atualizado com correção de robustez na detecção do jogo aberto.",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v1",
-      "downloads": 5
+      "downloads": 7
     },
     {
       "game_id": "blue-archive-steam",
