@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-22T10:27:32.483Z",
+  "updated_at": "2026-12-22T17:38:26.292Z",
   "entries": [
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.22-v1",
+      "name": "Stella Sora pt-BR 2026.12.22-v1",
+      "published_at": "2026-12-22T16:35:02Z",
+      "body": "Pack 0.52.0 — atualização do jogo 2.3.0 absorvida.\n\nO Stella Sora foi atualizado para a versão 2.3.0 em 22/12/2026 e esta versão realinha a tradução pt-BR à build nova:\n\n- 3.327 textos das tabelas (126 arquivos) e 3.501 strings de diálogo Lua (68 arquivos) novos ou alterados foram traduzidos.\n- Nada do que já estava traduzido foi perdido: os textos antigos continuam em pt-BR.\n- Texto em imagem (placas de título etc.) fica de fora desta vez: a atualização reescreveu os bundles de ícones e as imagens serão refeitas a partir dos bundles novos.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora). Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.22-v1",
+      "downloads": 14
+    },
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.22-v3",
+      "name": "2026.12.22 - v3 (tudo em PT-BR, sem cortes)",
+      "published_at": "2026-12-22T15:34:05Z",
+      "body": "# Azur Promilia PT-BR - 2026.12.22 v3\n\nNenhum texto cortado: os 47 registros que ainda ficavam em japonês por não\ncaberem no espaço do registro agora têm tradução PT-BR que cabe.\n\n## O que mudou\n\n- **47 textos reescritos de forma concisa** (sem reticências de corte, sem\n  perder a frase): indicações de tecla de ação, nomes de habilidades, diálogos\n  com ruby e mensagens de sistema.\n- **108.828 textos traduzidos** no pool atual - todos os registros que têm\n  tradução no pack ficaram em PT-BR (0 mantidos em japonês).\n- Método in-place mantido: nenhum offset muda, nada é truncado.\n- Pack de idioma atualizado junto.\n\n## Instalar\n\nPelo Gacha Translation Hub, com o jogo fechado: **Aplicar tradução**.\n\n## Arquivos\n\n- `sz51p396.pt-BR.patch.gz` - patch binário JP → PT (aplicado pelo Hub)\n- `pool-patch.meta.json` - hashes e tamanho do pool desta versão\n- `pt-BR.language-pack.json.gz` - pack de textos\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.22-v3",
+      "downloads": 20
+    },
+    {
+      "game_id": "azur-promilia-jp",
+      "game_title": "Azur Promilia",
+      "accent": "#3B82F6",
+      "tag": "2026.12.22-v2",
+      "name": "2026.12.22 - v2 (pool atual, 108.781 textos)",
+      "published_at": "2026-12-22T14:15:54Z",
+      "body": "# Azur Promilia PT-BR - 2026.12.22 v2\n\nTradução refeita para o pool atual do jogo (build 35620693), depois da\natualização de 22/12.\n\n## O que mudou\n\n- **Pool atual identificado**: `futodiwdymk1u5kszj6w.r`\n  (137.371.165 B, sha256 `ca1df6ef…f071`), na pasta persistente que o jogo lê\n  (`AzurPromiliaJP_Data\\.res\\raw_base_package\\BundleFiles`).\n- **Patch PT reconstruído** para esse pool: 108.781 textos traduzidos.\n  47 registros ficaram no original por não caberem no espaço do registro\n  (método in-place: nenhum offset muda, nada é truncado).\n- **Pack de idioma** com os rótulos de `static_ui` que faltavam\n  (画質, エフェクト品質, AO品質).\n\n## Instalar\n\nPelo Gacha Translation Hub, com o jogo fechado: **Aplicar tradução**.\n\n## Arquivos\n\n- `sz51p396.pt-BR.patch.gz` - patch binário JP → PT (aplicado pelo Hub)\n- `pool-patch.meta.json` - hashes e tamanho do pool desta versão\n- `pt-BR.language-pack.json.gz` - pack de textos\n",
+      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.22-v2",
+      "downloads": 14
+    },
     {
       "game_id": "nte-steam",
       "game_title": "Neverness to Everness",
@@ -10,7 +43,7 @@
       "published_at": "2026-12-21T13:23:24Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub.\n\nCobertura desta versão: 95.989 de 101.059 textos (95,0%).\n\nInclui também os textos em imagem de sign-in traduzidos no container Zen (CORREIO DE COMPRAS e NTE 7 DIAS DE LOGIN).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.21-v1",
-      "downloads": 46
+      "downloads": 58
     },
     {
       "game_id": "nikke-pc",
@@ -21,7 +54,7 @@
       "published_at": "2026-12-21T11:40:25Z",
       "body": "Pack v3: 286.015 linhas de texto traduzidas (380 arquivos de lote, 30 bancos). Interface, menus e história em andamento. Aplicar pelo Hub com o jogo fechado; o Hub instala o proxy sqlite3 e serve os bancos traduzidos. Selecione INGLÊS no jogo para ver o português.",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.21-v3",
-      "downloads": 48
+      "downloads": 59
     },
     {
       "game_id": "blue-archive-steam",
@@ -32,7 +65,7 @@
       "published_at": "2026-12-20T21:47:40Z",
       "body": "Tradução pt-BR completa: textos do DB (SQLCipher) + textos em imagens/UI.\\n\\nO aplicador agora aplica automaticamente tanto o banco de dados quanto as imagens do jogo. Boxes expandidos para textos mais longos. Traduções abreviadas para caber nas caixas.\\n\\nInstalação via Gacha Translation Hub ou manual: ba-aplicador apply <pasta do jogo> <pack.zip> <pasta de backup>\\n\\nRequer Blue Archive (Steam).",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.5",
-      "downloads": 30
+      "downloads": 31
     },
     {
       "game_id": "azur-promilia-jp",
@@ -43,7 +76,7 @@
       "published_at": "2026-12-20T14:10:47Z",
       "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v2\n\n- Nomes próprios em chinês dentro dos textos PT substituídos pelos nomes aprovados: 新芽山谷 → Vale dos Brotos, 弗利斯 → Fleece, 源千代 → Chiyo, 法兰塔 → Faranta, 阿比 → Abby, 寒悠悠 → Xiaoyu, entre outros (93 substituições; 41 recusadas por não caberem no slot).\n- 108.781 textos traduzidos, 47 mantidos no original, 0 truncados, 0 ponteiros reescritos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `70d12d3afe019b73cae1f232c252b465b16cd1391b15364a9cab897bf111c6e8`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.072.030 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
       "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 111
+      "downloads": 129
     },
     {
       "game_id": "brown-dust-2-pc",
@@ -54,7 +87,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 51
+      "downloads": 64
     },
     {
       "game_id": "brown-dust-2-pc",
@@ -68,17 +101,6 @@
       "downloads": 4
     },
     {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.20-v1",
-      "name": "2026.12.20 - v1 (108.781 textos, 0 ponteiros)",
-      "published_at": "2026-12-20T05:49:14Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.20 · v1\n\nCobertura praticamente completa no modo seguro (100% in-place, sem deslocar offsets nem reescrever ponteiros).\n\n- **108.781 textos traduzidos** (de 108.828 casados); apenas 47 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `89c8f713791987807b292aa17ba33726701eb95457687dba337f19f56f437638`\n- Patch: `sz51p396.pt-BR.patch.gz` (8.073.104 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 9
-    },
-    {
       "game_id": "stella-sora-steam",
       "game_title": "Stella Sora",
       "accent": "#2DD4BF",
@@ -87,18 +109,7 @@
       "published_at": "2026-12-20T04:07:14Z",
       "body": "Pack 0.51.0: 127.217 textos (16 bundles). Correcao importante: identificadores de camada de UI do AllEnum.lua nao sao mais traduzidos (o convite do Heartlink volta a abrir). Tabelas do jogo 100% e dialogos em Lua 100%.",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 87
-    },
-    {
-      "game_id": "azur-promilia-jp",
-      "game_title": "Azur Promilia",
-      "accent": "#3B82F6",
-      "tag": "2026.12.19-v5",
-      "name": "2026.12.19 - v5 (105.419 textos, 0 ponteiros)",
-      "published_at": "2026-12-20T00:55:14Z",
-      "body": "# Tradução pt-BR Azur Promilia · 2026.12.19 · v5\n\nCobertura recuperada mantendo o modo 100% in-place (o que resolveu o loop de carregamento).\n\n- **105.419 textos traduzidos** (antes 92.925 na v4); 3.409 registros mantêm o original por não caberem no slot fixo.\n- **0 ponteiros reescritos**, 0 offsets deslocados, 0 truncamentos.\n- Pool: jp_sha256 `189b2b3aaee725415f34708abe609c9059c932a442197c6dc999c4b38bfb1989` (137.370.933 B)\n- PT pool sha256: `1d5bb1264a75389d6deaf70ca3f5b88af6b76fc70695926a4251830840428f82`\n- Patch: `sz51p396.pt-BR.patch.gz` (7.905.027 B)\n\n## Instalar\nPelo **Gacha Translation Hub** → Azur Promilia → **Atualizar tradução**.\n",
-      "html_url": "https://github.com/ReinhardTDT/azur-promilia-ptbr/releases/tag/2026.12.19-v5",
-      "downloads": 10
+      "downloads": 124
     },
     {
       "game_id": "nte-steam",
@@ -145,17 +156,6 @@
       "downloads": 9
     },
     {
-      "game_id": "stella-sora-steam",
-      "game_title": "Stella Sora",
-      "accent": "#2DD4BF",
-      "tag": "2026.12.18-v1",
-      "name": "Stella Sora pt-BR 2026.12.18-v1",
-      "published_at": "2026-12-18T12:45:16Z",
-      "body": "Pack 0.34.0: 127.219 textos (16 bundles). Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos). Aplicador atualizado com correção de robustez na detecção do jogo aberto.",
-      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v1",
-      "downloads": 7
-    },
-    {
       "game_id": "blue-archive-steam",
       "game_title": "Blue Archive",
       "accent": "#2D9CDB",
@@ -186,7 +186,7 @@
       "published_at": "2026-12-16T09:59:03Z",
       "body": "Tradução pt-BR pelo Gacha Translation Hub — revisão completa de português europeu.\n\nO que esta versão corrige:\n- Passe automático de PT-PT para PT-BR em 4.188 entradas: tratamento por \"tu\" convertido para \"você\" (presente, pretérito, imperfeito, condicional, futuro, subjuntivo, imperativo e infinitivo pessoal), possessivos e pronomes (teu/tua/teus/tuas/contigo/ti), ênclise europeia virou próclise brasileira (diz-me -> me diz) e \"estar a + infinitivo\" virou gerúndio.\n- Falas arcaicas de \"vós\" convertidas: \"Fazei o que crerdes... vireis a mim\" -> \"Façam o que acreditam... virão a mim\"; \"ide em frente e salvai o meu povo. Sereis chamados\" -> \"vão em frente e salvem o meu povo. Serão chamados\"; \"testemunhastes\", \"recebestes\", \"crerdes\", \"estais\", \"sois\", \"dize\", \"encontrareis\".\n- Vocabulário de Portugal trocado: \"saias\" (Outskirts) -> Arredores; \"sítio\" -> lugar/local; facto/factor -> fato/fator; espectáculo -> espetáculo; cobarde -> covarde; rapariga -> garota; insecto -> inseto; exacto -> exato; desporto -> esporte; comboio -> trem; ecrã -> tela; camião -> caminhão; táctica -> tática; adoptar -> adotar; constipação -> resfriado; camisolas -> suéteres; tramado -> ferrado; giro/giros -> fofo/fofos; \"te apanhar\" -> \"te pegar\"; \"porque é que\" -> \"por que\"; \"pois não?\" -> \"né?\".\n- \"Turnos\" corrigidos: cartas e efeitos que diziam \"gira\" no lugar de turno agora mostram \"turno/turnos\" (\"Por 3 turnos\", \"Cada 4 turnos\").\n- Mantém tudo das anteriores: tela inicial \"TOQUE P/ JOGAR\" e \"Reparar Recursos\" no executável, 37 imagens com texto, banco KO editado, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento.\n- Cobertura no banco: 53.919/115.669 registros (46,6%) — o arquivo tem tamanho fixo e o orçamento é gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.15",
-      "downloads": 51
+      "downloads": 63
     },
     {
       "game_id": "chaos-zero-nightmare",
