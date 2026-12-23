@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-23T16:41:05.476Z",
+  "updated_at": "2026-12-23T21:37:58.308Z",
   "entries": [
+    {
+      "game_id": "nte-steam",
+      "game_title": "Neverness to Everness",
+      "accent": "#E24A8B",
+      "tag": "2026.12.23-v1",
+      "name": "Neverness to Everness pt-BR 2026.12.23-v1",
+      "published_at": "2026-12-23T18:25:32Z",
+      "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
+      "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.23-v1",
+      "downloads": 3
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.18",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.18",
+      "published_at": "2026-12-23T17:39:58Z",
+      "body": "# Chaos Zero Nightmare pt-BR v0.5.18\n\nCorreção urgente da v0.5.17 na build atual do jogo.\n\nProblema: na v0.5.17 o banco traduzido crescia além do tamanho original e o\nmanifest.ssra era gravado com o `dec` novo. Ao abrir o jogo, o launcher/STOVE\nrestaura o manifest ao original do servidor; com o tamanho declarado errado,\no jogo não lia o banco de textos e exibia as chaves dos registros\n(settings_category@title@graphics, ui_on, ui_common_apply...).\n\nCorreção:\n\n- Modo de crescimento desligado: o chunk traduzido volta a caber exatamente no\n  tamanho original (dec e comp iguais aos do servidor) e o manifest.ssra não\n  é tocado. A quantidade volta ao patamar anterior, com as telas e cartas\n  prioritárias traduzidas dentro do orçamento.\n- Dicionário mantido: base anterior com somente as substituições dos MDs\n  auditados v92 (glossário e textos aprovados pela revisora).\n- Aplicador mantém as correções de formato da build nova (tabela de arquivos\n  do manifest por contagem de chunks; fase XOR detectada automaticamente).\n\nCobertura medida na build atual, dentro do tamanho original:\n54.893 registros gravados de 120.156 textos (dec inalterado: 24.777.922 bytes).\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.18",
+      "downloads": 6
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.17",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.17",
+      "published_at": "2026-12-23T17:28:58Z",
+      "body": "# Chaos Zero Nightmare pt-BR v0.5.17\n\nCompatível com a build atual do jogo e com os textos aprovados nos MDs auditados v92.\n\n- Dicionário: base anterior com somente as substituições dos MDs aplicadas\n  (glossário de combate + textos de menus/títulos/cartas aprovados pela revisora).\n  1.499 entradas alteradas em 65.842; tokens do jogo preservados.\n- Exemplos: Bind → Vínculo; Brand → Estigma (Mark → Marca); Lead → Iniciativa;\n  Haste → Rapidez; Draw Pile → Pilha de Compra; Exhaust → Exaurir/Exaustão;\n  Vulnerable → Vulnerabilidade; Weaken → Enfraquecimento; Epiphany → Epifania;\n  Aether → Éter; Exchange Shop → Loja de Trocas; Grade (filtro) → Raridade;\n  nomes de cartas e títulos conforme as tabelas aprovadas.\n- Aplicador corrigido para a build nova: tabela de arquivos do manifest\n  deslocada (66 chunks) e fase XOR detectada automaticamente (233 nesta build;\n  0 na builds anterior).\n- Cobertura medida na build atual pelo montar_padded_chunk:\n  110.246 registros gravados de 120.156 textos do banco.\n  O número antigo do catálogo (53.765) estava defasado: com o mesmo dicionário\n  de 65.842 entradas, a build anterior também gravava cerca de 111 mil registros.\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.17",
+      "downloads": 5
+    },
+    {
+      "game_id": "chaos-zero-nightmare",
+      "game_title": "Chaos Zero Nightmare",
+      "accent": "#F59E0B",
+      "tag": "v0.5.16",
+      "name": "Chaos Zero Nightmare pt-BR v0.5.16",
+      "published_at": "2026-12-23T16:50:30Z",
+      "body": "# Chaos Zero Nightmare pt-BR v0.5.16\n\nGlossário auditado (MDs v92) aplicado ao dicionário.\n\n- 1.385 strings padronizadas em 65.842 entradas do dicionário, com tokens do jogo preservados.\n- Famílias principais: Draw Pile → Pilha de Compra; Defense-Based Damage → Dano baseado na Defesa;\n  Bind → Vínculo; Brand → Estigma (Mark continua Marca); Lead → Iniciativa; Haste → Rapidez;\n  Opener → Abertura; Exhaust → Exaurir/Exaustão; Vulnerable → Vulnerabilidade;\n  Weaken → Enfraquecimento; Ravage → Quebra; Epiphany → Epifania; Aether → Éter;\n  Bullet → Munição (nomes de carta preservados); Exchange Shop → Loja de Trocas.\n- Base de termos: czn_tools/glossario_czn.py, com a seção de origem de cada regra.\n- Cobertura medida pelo aplicador (registros efetivamente gravados): 111.188 de 115.668 registros do banco de textos. O número antigo do catálogo (53.765) estava defasado: o pack anterior também gravava ~111 mil registros com o mesmo dicionário de 65.842 entradas.\n\nO aplicador não mudou nesta versão; só o pack.\n",
+      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.16",
+      "downloads": 1
+    },
     {
       "game_id": "stella-sora-steam",
       "game_title": "Stella Sora",
@@ -10,7 +54,7 @@
       "published_at": "2026-12-22T16:35:02Z",
       "body": "Pack 0.52.0 — atualização do jogo 2.3.0 absorvida.\n\nO Stella Sora foi atualizado para a versão 2.3.0 em 22/12/2026 e esta versão realinha a tradução pt-BR à build nova:\n\n- 3.327 textos das tabelas (126 arquivos) e 3.501 strings de diálogo Lua (68 arquivos) novos ou alterados foram traduzidos.\n- Nada do que já estava traduzido foi perdido: os textos antigos continuam em pt-BR.\n- Texto em imagem (placas de título etc.) fica de fora desta vez: a atualização reescreveu os bundles de ícones e as imagens serão refeitas a partir dos bundles novos.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora). Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.22-v1",
-      "downloads": 94
+      "downloads": 105
     },
     {
       "game_id": "nte-steam",
@@ -21,7 +65,7 @@
       "published_at": "2026-12-21T13:23:24Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub.\n\nCobertura desta versão: 95.989 de 101.059 textos (95,0%).\n\nInclui também os textos em imagem de sign-in traduzidos no container Zen (CORREIO DE COMPRAS e NTE 7 DIAS DE LOGIN).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.21-v1",
-      "downloads": 69
+      "downloads": 72
     },
     {
       "game_id": "nikke-pc",
@@ -32,7 +76,7 @@
       "published_at": "2026-12-21T11:40:25Z",
       "body": "Pack v3: 286.015 linhas de texto traduzidas (380 arquivos de lote, 30 bancos). Interface, menus e história em andamento. Aplicar pelo Hub com o jogo fechado; o Hub instala o proxy sqlite3 e serve os bancos traduzidos. Selecione INGLÊS no jogo para ver o português.",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.21-v3",
-      "downloads": 72
+      "downloads": 73
     },
     {
       "game_id": "blue-archive-steam",
@@ -54,7 +98,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 80
+      "downloads": 82
     },
     {
       "game_id": "brown-dust-2-pc",
@@ -142,39 +186,6 @@
       "published_at": "2026-12-18T02:22:04Z",
       "body": "# Blue Archive PT-BR v0.1.3\n\nAjustes de rótulos da Caixa de Correio: textos mais curtos para caber nos quadros da interface.\n\n## O que mudou\n\n- `ba-ptbr-pack.zip` v0.1.3: 275.376 strings.\n- `Receipt History`: \"Histórico de Recebimento\" → **\"Histórico\"** (o texto antigo passava do quadro lateral).\n- `Unclaimed`: \"Não reivindicado\" → **\"Não coletado\"**.\n\n## O que não muda\n\n- Títulos e remetentes dos e-mails (\"Schale's Gift has arrived!\", \"Maintenance Complete!\", \"From Schale\") vêm do servidor e não passam pelo banco do jogo.\n- A data do recibo é formatada pelo próprio cliente no padrão inglês.\n\n## Validação\n\n- `verificar_traduzido.py`: 279.783 strings, 0 fora da base, 0 estrutura inválida.\n- Apply no jogo real: 337.078 campos em 17 tabelas, CRC32 0x3e1d0375 fechado, releitura conferida.\n\n## SHA-256\n\n```\nba-ptbr-pack.zip  E6ECDF4F88A9FA4F87EBD9C1EB4DBF450F30E178EE49BEE67D321BB6D9185E86\nba-aplicador.exe  9EAA50096F493BA5F14630AC9486B65C4F1C5FE9C7166FFCA5A6BCA3CFDEE5AE\n```",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.3",
-      "downloads": 2
-    },
-    {
-      "game_id": "chaos-zero-nightmare",
-      "game_title": "Chaos Zero Nightmare",
-      "accent": "#F59E0B",
-      "tag": "v0.5.15",
-      "name": "Chaos Zero Nightmare pt-BR v0.5.15",
-      "published_at": "2026-12-16T09:59:03Z",
-      "body": "Tradução pt-BR pelo Gacha Translation Hub — revisão completa de português europeu.\n\nO que esta versão corrige:\n- Passe automático de PT-PT para PT-BR em 4.188 entradas: tratamento por \"tu\" convertido para \"você\" (presente, pretérito, imperfeito, condicional, futuro, subjuntivo, imperativo e infinitivo pessoal), possessivos e pronomes (teu/tua/teus/tuas/contigo/ti), ênclise europeia virou próclise brasileira (diz-me -> me diz) e \"estar a + infinitivo\" virou gerúndio.\n- Falas arcaicas de \"vós\" convertidas: \"Fazei o que crerdes... vireis a mim\" -> \"Façam o que acreditam... virão a mim\"; \"ide em frente e salvai o meu povo. Sereis chamados\" -> \"vão em frente e salvem o meu povo. Serão chamados\"; \"testemunhastes\", \"recebestes\", \"crerdes\", \"estais\", \"sois\", \"dize\", \"encontrareis\".\n- Vocabulário de Portugal trocado: \"saias\" (Outskirts) -> Arredores; \"sítio\" -> lugar/local; facto/factor -> fato/fator; espectáculo -> espetáculo; cobarde -> covarde; rapariga -> garota; insecto -> inseto; exacto -> exato; desporto -> esporte; comboio -> trem; ecrã -> tela; camião -> caminhão; táctica -> tática; adoptar -> adotar; constipação -> resfriado; camisolas -> suéteres; tramado -> ferrado; giro/giros -> fofo/fofos; \"te apanhar\" -> \"te pegar\"; \"porque é que\" -> \"por que\"; \"pois não?\" -> \"né?\".\n- \"Turnos\" corrigidos: cartas e efeitos que diziam \"gira\" no lugar de turno agora mostram \"turno/turnos\" (\"Por 3 turnos\", \"Cada 4 turnos\").\n- Mantém tudo das anteriores: tela inicial \"TOQUE P/ JOGAR\" e \"Reparar Recursos\" no executável, 37 imagens com texto, banco KO editado, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento.\n- Cobertura no banco: 53.919/115.669 registros (46,6%) — o arquivo tem tamanho fixo e o orçamento é gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
-      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.15",
-      "downloads": 74
-    },
-    {
-      "game_id": "chaos-zero-nightmare",
-      "game_title": "Chaos Zero Nightmare",
-      "accent": "#F59E0B",
-      "tag": "v0.5.14",
-      "name": "Chaos Zero Nightmare pt-BR v0.5.14",
-      "published_at": "2026-12-16T06:36:06Z",
-      "body": "Tradução pt-BR pelo Gacha Translation Hub — tela inicial traduzida no executável.\n\nO que esta versão corrige:\n- Tela inicial em português: \"TOUCH TO START\" vira \"TOQUE P/ JOGAR\" e o botão \"Repair Resources\" vira \"Reparar Recursos\". Essas strings vivem criptografadas (XOR 0x5A) dentro do ssr-stove-shield.exe — o aplicador agora aplica o patch de mesmo tamanho no executável, com backup do original no Hub e restauração pelo botão Restaurar, como os demais arquivos.\n- Strings da janela do patcher traduzidas no mesmo formato: \"Verificando o patch\", \"Coletando dados de atualização...\", \"Verificando recursos\", \"Procurando alvos de download\", mensagem de reparo e \"Continuar\".\n- Mantém tudo das anteriores: descrições de evento, Patente de Capitão, estatísticas detalhadas, ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento, itens do catálogo em português, cartas completas com glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), 37 imagens com texto e o banco KO editado.\n- Cobertura no banco: 52.968/115.669 registros (45,8%) — o arquivo tem tamanho fixo e o orçamento segue gasto primeiro em telas e cartas; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Se o jogo não abrir depois de aplicar, use Restaurar no Hub (o executável original volta) e me avise.\n",
-      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.14",
-      "downloads": 6
-    },
-    {
-      "game_id": "chaos-zero-nightmare",
-      "game_title": "Chaos Zero Nightmare",
-      "accent": "#F59E0B",
-      "tag": "v0.5.13",
-      "name": "Chaos Zero Nightmare pt-BR v0.5.13",
-      "published_at": "2026-12-16T05:37:18Z",
-      "body": "Tradução pt-BR pelo Gacha Translation Hub — varredura de glossário nas descrições.\n\nO que esta versão corrige:\n- Inglês residual removido das traduções aceitas: Skill vira Habilidade, Cost vira Custo, Ally/Allies viram Aliado/Aliados, Basic vira Básica, Passive vira Passiva, Gain vira Ganho, Exhaust vira Esgotar, Increase vira Aumento, Turn Draw vira Compra do Turno (\"Turn-\" vira \"Turno-\"). Varredura no dicionário: zero ocorrências dessas palavras em inglês fora de tokens.\n- Concordância e resíduos corrigidos: \"uma carta\" (era \"um carta\"), \"designado\" (era \"atribuído\"), registro/atual/direto/correto/fato/trem no lugar de registo/actual/directo/correcto/facto/comboio, \"comprada\" para Drawn.\n- Mantém tudo das anteriores: descrições de evento, estatísticas detalhadas, Patente de Capitão, ON/OFF como Ativado/Desligado, abas 1°/2°/3° Suprimento, itens do catálogo em português, cartas completas com o glossário (Shield=Escudo, Draw=Comprar, Critical Damage=Dano Crítico, Bind=Conexão, Anticipation=Antecipação), tela inicial \"TOQUE P/ JOGAR\" e as 37 imagens com texto.\n- Cobertura no banco: 52.968/115.669 registros (45,8%) — o arquivo tem tamanho fixo e o orçamento segue gasto primeiro em telas, cartas e itens; diálogos/história longos ficam parcialmente em inglês.\n\nAplicar pelo hub com o jogo fechado (pede administrador). Após atualização do jogo pela STOVE, feche o jogo e clique em Aplicar tradução de novo.\n",
-      "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.13",
       "downloads": 2
     }
   ]
