@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-24T20:52:10.483Z",
+  "updated_at": "2026-12-25T01:00:23.631Z",
   "entries": [
     {
       "game_id": "nikke-pc",
       "game_title": "GODDESS OF VICTORY: NIKKE",
       "accent": "#FF6A3D",
-      "tag": "2026.12.24-v6",
-      "name": "NIKKE PT-BR - pack v6 (legendas realinhadas ao SRT EN)",
-      "published_at": "2026-12-24T17:09:50Z",
-      "body": "Pack v6: mesmos 921 lotes do texto (571.079 linhas) + legendas de cinemática realinhadas aos tempos e à segmentação do SRT em inglês do jogo (408 cues nas 21 cenas com legenda). Inclui o aplicador com o srt_catalog atualizado. Aplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo. As 11 cenas restantes nao possuem faixa de legenda no jogo (Subtitles nulo).",
-      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v6",
-      "downloads": 7
+      "tag": "2026.12.24-v9",
+      "name": "NIKKE PT-BR - pack v9 (cartas do BUBBLE WAR traduzidas)",
+      "published_at": "2026-12-24T22:33:18Z",
+      "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
+      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
+      "downloads": 1
     },
     {
       "game_id": "nikke-pc",
       "game_title": "GODDESS OF VICTORY: NIKKE",
       "accent": "#FF6A3D",
-      "tag": "2026.12.24-v5",
-      "name": "NIKKE PT-BR - pack v5 (texto completo + legendas de cinematica)",
-      "published_at": "2026-12-24T15:51:58Z",
-      "body": "Pack v5 FINAL do texto: 921 lotes validados, 571.079 linhas traduzidas nos bancos (457.704 strings unicas). Inclui legendas PT-BR nas cinematicas via hook no processo (21 cenas, 408 cues) servidas pelo proxy sqlite3. Aplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo para o texto aparecer em PT-BR. Opcional: nikke-localizer.exe apenas das releases anteriores (nao necessario nesta versao).",
-      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v5",
-      "downloads": 0
+      "tag": "2026.12.24-v8",
+      "name": "NIKKE PT-BR - pack v8 (lea 2: ENTER/START/Challenge/Touch to continue em PT)",
+      "published_at": "2026-12-24T21:54:48Z",
+      "body": "NIKKE PT-BR - pack v8 (leva 2 dos textos em imagem)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e leva 1 do v7):\n- Novas texturas traduzidas em runtime pelo hook ChunkStream (12 bundles PT no total):\n  * Botao ENTER do evento ce004 (partes 1 e 3): \"ENTER\" -> \"ENTRAR\"\n  * Botao ENTER do evento arkranger: \"ENTER\" -> \"ENTRAR\" (neon)\n  * Botao START do evento Bubble March / Last Kingdom: \"START\" -> \"INICIAR\" (normal e pressed)\n  * Faixas \"Challenge\" do Bubble March (lobby flag e marker de mapa): \"Challenge\" -> \"DESAFIO\"\n  * Dialogo do ce003: \"~Touch to continue~\" -> \"~Toque para continuar~\"\n- Aplicador inalterado em relacao ao v7 (proxy com hook ChunkStream, sha256 5769d5ae...).\n- Pack com os 12 bundles PT: 214.559.926 B, sha256 03153d4553386021...\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
+      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v8",
+      "downloads": 4
     },
     {
       "game_id": "nikke-pc",
       "game_title": "GODDESS OF VICTORY: NIKKE",
       "accent": "#FF6A3D",
-      "tag": "2026.12.24-v4",
-      "name": "NIKKE PT-BR - pack v4 (lotes ate 280 + legendas de cinematica)",
-      "published_at": "2026-12-24T14:51:25Z",
-      "body": "Pack v4: 287.722 linhas traduzidas (383 arquivos de lote validados, 30 bancos). Inclui legendas PT-BR nas cinematicas via hook no processo (21 cenas, 408 cues) servidas pelo proxy sqlite3 - sem overlay. Aplicar pelo Hub com o jogo fechado; selecionar INGLÊS no jogo. Opcional: nikke-localizer.exe (reserva, nao necessario).",
-      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v4",
-      "downloads": 2
+      "tag": "2026.12.24-v7",
+      "name": "NIKKE PT-BR - pack v7 (textos em imagem: passe, natal, outpost e submenu)",
+      "published_at": "2026-12-24T21:04:01Z",
+      "body": "NIKKE PT-BR - pack v7 (textos em imagem + hook de bundles)\n\nNovidades desta versão:\n- Textos que estavam em textura/imagem agora aparecem em português, servidos em runtime pelo hook de bundle (ChunkStream.Read) no proxy sqlite3.dll, sem tocar nos arquivos assinados do jogo:\n  * Banner do Mission Pass: \"MISSION PASS / SEASON 50\" -> \"PASSE DE MISSÃO / TEMPORADA 50\"\n  * Título do evento de Natal: \"COZY ROZY X-MAS\" -> \"COZY ROZY NATAL\"\n  * Watermark do passe e popups: \"REWARD\" -> \"RECOMPENSA\" (também \"GET REWARD\" -> \"RESGATAR\")\n  * Botão do Outpost no lobby: \"OUTPOST DEFENSE\" -> \"DEFESA DO POSTO\"\n  * Título do submenu: \"SUB MENU\" -> \"SUBMENU\"\n- Strings corrigidas nos Locale: \"Outpost\" -> \"Posto Avançado\"; \"TRACING THE STARS\" (botão do lobby e tema do jukebox) -> \"TRILHANDO AS ESTRELAS\".\n- O aplicador agora extrai a pasta bundles PT (6 bundles) para o ptbr_db; o proxy novo (a629e00b...) carrega esses bundles por cima dos originais do patch.\n- Demais 921 lotes (571.079 linhas) e as legendas de cinemática do v6 seguem iguais.\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo. Requer o aplicador novo (incluido nesta release).\n\nLimitacao conhecida: o texto \"LV.\" do botão de defesa do Outpost é montado em código (não é imagem nem chave de Locale); os percentuais são dinâmicos e não precisam de tradução.\n",
+      "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v7",
+      "downloads": 5
     },
     {
       "game_id": "nte-steam",
@@ -43,7 +43,7 @@
       "published_at": "2026-12-23T18:25:32Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.23-v1",
-      "downloads": 16
+      "downloads": 21
     },
     {
       "game_id": "chaos-zero-nightmare",
@@ -54,7 +54,7 @@
       "published_at": "2026-12-23T17:39:58Z",
       "body": "# Chaos Zero Nightmare pt-BR v0.5.18\n\nCorreção urgente da v0.5.17 na build atual do jogo.\n\nProblema: na v0.5.17 o banco traduzido crescia além do tamanho original e o\nmanifest.ssra era gravado com o `dec` novo. Ao abrir o jogo, o launcher/STOVE\nrestaura o manifest ao original do servidor; com o tamanho declarado errado,\no jogo não lia o banco de textos e exibia as chaves dos registros\n(settings_category@title@graphics, ui_on, ui_common_apply...).\n\nCorreção:\n\n- Modo de crescimento desligado: o chunk traduzido volta a caber exatamente no\n  tamanho original (dec e comp iguais aos do servidor) e o manifest.ssra não\n  é tocado. A quantidade volta ao patamar anterior, com as telas e cartas\n  prioritárias traduzidas dentro do orçamento.\n- Dicionário mantido: base anterior com somente as substituições dos MDs\n  auditados v92 (glossário e textos aprovados pela revisora).\n- Aplicador mantém as correções de formato da build nova (tabela de arquivos\n  do manifest por contagem de chunks; fase XOR detectada automaticamente).\n\nCobertura medida na build atual, dentro do tamanho original:\n54.893 registros gravados de 120.156 textos (dec inalterado: 24.777.922 bytes).\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.18",
-      "downloads": 19
+      "downloads": 23
     },
     {
       "game_id": "chaos-zero-nightmare",
@@ -87,7 +87,7 @@
       "published_at": "2026-12-22T16:35:02Z",
       "body": "Pack 0.52.0 — atualização do jogo 2.3.0 absorvida.\n\nO Stella Sora foi atualizado para a versão 2.3.0 em 22/12/2026 e esta versão realinha a tradução pt-BR à build nova:\n\n- 3.327 textos das tabelas (126 arquivos) e 3.501 strings de diálogo Lua (68 arquivos) novos ou alterados foram traduzidos.\n- Nada do que já estava traduzido foi perdido: os textos antigos continuam em pt-BR.\n- Texto em imagem (placas de título etc.) fica de fora desta vez: a atualização reescreveu os bundles de ícones e as imagens serão refeitas a partir dos bundles novos.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora). Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.22-v1",
-      "downloads": 135
+      "downloads": 145
     },
     {
       "game_id": "nte-steam",
@@ -109,7 +109,7 @@
       "published_at": "2026-12-20T21:47:40Z",
       "body": "Tradução pt-BR completa: textos do DB (SQLCipher) + textos em imagens/UI.\\n\\nO aplicador agora aplica automaticamente tanto o banco de dados quanto as imagens do jogo. Boxes expandidos para textos mais longos. Traduções abreviadas para caber nas caixas.\\n\\nInstalação via Gacha Translation Hub ou manual: ba-aplicador apply <pasta do jogo> <pack.zip> <pasta de backup>\\n\\nRequer Blue Archive (Steam).",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.5",
-      "downloads": 39
+      "downloads": 41
     },
     {
       "game_id": "brown-dust-2-pc",
@@ -120,7 +120,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 92
+      "downloads": 95
     },
     {
       "game_id": "brown-dust-2-pc",
