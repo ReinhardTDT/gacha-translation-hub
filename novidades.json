@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:33:02.804Z",
+  "updated_at": "2026-12-26T06:35:04.598Z",
   "entries": [
     {
       "game_id": "nte-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-25T20:15:42Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nCorreção: os textos que apareciam em espanhol (locres atualizados pelo jogo no PatchPaks) agora são entregues também pelo container Zen (.utoc/.ucas), incluindo os slots de Engine, OneEngineSDK (tela de login) e Online.\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.25-v1",
-      "downloads": 4
+      "downloads": 5
     },
     {
       "game_id": "nikke-pc",
@@ -21,7 +21,7 @@
       "published_at": "2026-12-24T22:33:18Z",
       "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
-      "downloads": 7
+      "downloads": 8
     },
     {
       "game_id": "nikke-pc",
@@ -98,7 +98,7 @@
       "published_at": "2026-12-22T16:35:02Z",
       "body": "Pack 0.52.0 — atualização do jogo 2.3.0 absorvida.\n\nO Stella Sora foi atualizado para a versão 2.3.0 em 22/12/2026 e esta versão realinha a tradução pt-BR à build nova:\n\n- 3.327 textos das tabelas (126 arquivos) e 3.501 strings de diálogo Lua (68 arquivos) novos ou alterados foram traduzidos.\n- Nada do que já estava traduzido foi perdido: os textos antigos continuam em pt-BR.\n- Texto em imagem (placas de título etc.) fica de fora desta vez: a atualização reescreveu os bundles de ícones e as imagens serão refeitas a partir dos bundles novos.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora). Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.22-v1",
-      "downloads": 209
+      "downloads": 211
     },
     {
       "game_id": "nte-steam",
