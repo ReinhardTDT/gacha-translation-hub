@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:27:28.929Z",
+  "updated_at": "2026-12-26T22:16:01.933Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-26T11:42:57Z",
       "body": "Pack 0.52.2 — correções de rótulo e compatibilidade com o hotfix de recursos 158.\n\n- Botão de configurações da barra de ações: \"Configurações\" virou \"Opções\" (o texto longo quebrava em duas linhas).\n- Botão do modo automático de cartas: \"Seleção Automática\" virou \"Automático\".\n- Compatível com a atualização de recursos 158 do jogo (2.3.0.158): o pack foi reaplicado sobre a base nova.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.26-v1",
-      "downloads": 1
+      "downloads": 2
     },
     {
       "game_id": "nte-steam",
@@ -142,7 +142,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 100
+      "downloads": 101
     },
     {
       "game_id": "brown-dust-2-pc",
