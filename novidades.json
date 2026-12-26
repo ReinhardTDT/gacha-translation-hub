@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26T06:35:04.598Z",
+  "updated_at": "2026-12-26T13:40:29.579Z",
   "entries": [
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.26-v1",
+      "name": "Stella Sora pt-BR 2026.12.26-v1",
+      "published_at": "2026-12-26T11:42:57Z",
+      "body": "Pack 0.52.2 — correções de rótulo e compatibilidade com o hotfix de recursos 158.\n\n- Botão de configurações da barra de ações: \"Configurações\" virou \"Opções\" (o texto longo quebrava em duas linhas).\n- Botão do modo automático de cartas: \"Seleção Automática\" virou \"Automático\".\n- Compatível com a atualização de recursos 158 do jogo (2.3.0.158): o pack foi reaplicado sobre a base nova.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.26-v1",
+      "downloads": 1
+    },
     {
       "game_id": "nte-steam",
       "game_title": "Neverness to Everness",
@@ -65,7 +76,7 @@
       "published_at": "2026-12-23T17:39:58Z",
       "body": "# Chaos Zero Nightmare pt-BR v0.5.18\n\nCorreção urgente da v0.5.17 na build atual do jogo.\n\nProblema: na v0.5.17 o banco traduzido crescia além do tamanho original e o\nmanifest.ssra era gravado com o `dec` novo. Ao abrir o jogo, o launcher/STOVE\nrestaura o manifest ao original do servidor; com o tamanho declarado errado,\no jogo não lia o banco de textos e exibia as chaves dos registros\n(settings_category@title@graphics, ui_on, ui_common_apply...).\n\nCorreção:\n\n- Modo de crescimento desligado: o chunk traduzido volta a caber exatamente no\n  tamanho original (dec e comp iguais aos do servidor) e o manifest.ssra não\n  é tocado. A quantidade volta ao patamar anterior, com as telas e cartas\n  prioritárias traduzidas dentro do orçamento.\n- Dicionário mantido: base anterior com somente as substituições dos MDs\n  auditados v92 (glossário e textos aprovados pela revisora).\n- Aplicador mantém as correções de formato da build nova (tabela de arquivos\n  do manifest por contagem de chunks; fase XOR detectada automaticamente).\n\nCobertura medida na build atual, dentro do tamanho original:\n54.893 registros gravados de 120.156 textos (dec inalterado: 24.777.922 bytes).\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.18",
-      "downloads": 27
+      "downloads": 28
     },
     {
       "game_id": "chaos-zero-nightmare",
@@ -154,17 +165,6 @@
       "body": "Pack 0.51.0: 127.217 textos (16 bundles). Correcao importante: identificadores de camada de UI do AllEnum.lua nao sao mais traduzidos (o convite do Heartlink volta a abrir). Tabelas do jogo 100% e dialogos em Lua 100%.",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.20-v1",
       "downloads": 124
-    },
-    {
-      "game_id": "stella-sora-steam",
-      "game_title": "Stella Sora",
-      "accent": "#2DD4BF",
-      "tag": "2026.12.18-v2",
-      "name": "Stella Sora pt-BR 2026.12.18-v2",
-      "published_at": "2026-12-18T16:57:40Z",
-      "body": "Pack 0.35.0: 127.219 textos (16 bundles). Termo do passe renomeado: \"Concessão\" agora aparece como \"Passe\". Tabelas do jogo 100% (57.181/57.181) e diálogos em Lua 100% (70.038/70.038, 1.046 arquivos).",
-      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.18-v2",
-      "downloads": 9
     },
     {
       "game_id": "blue-archive-steam",
