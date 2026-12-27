@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:38:19.605Z",
+  "updated_at": "2026-12-27T07:46:12.459Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-26T11:42:57Z",
       "body": "Pack 0.52.2 — correções de rótulo e compatibilidade com o hotfix de recursos 158.\n\n- Botão de configurações da barra de ações: \"Configurações\" virou \"Opções\" (o texto longo quebrava em duas linhas).\n- Botão do modo automático de cartas: \"Seleção Automática\" virou \"Automático\".\n- Compatível com a atualização de recursos 158 do jogo (2.3.0.158): o pack foi reaplicado sobre a base nova.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.26-v1",
-      "downloads": 4
+      "downloads": 10
     },
     {
       "game_id": "nte-steam",
@@ -21,7 +21,7 @@
       "published_at": "2026-12-25T20:15:42Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nCorreção: os textos que apareciam em espanhol (locres atualizados pelo jogo no PatchPaks) agora são entregues também pelo container Zen (.utoc/.ucas), incluindo os slots de Engine, OneEngineSDK (tela de login) e Online.\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.25-v1",
-      "downloads": 6
+      "downloads": 7
     },
     {
       "game_id": "nikke-pc",
@@ -32,7 +32,7 @@
       "published_at": "2026-12-24T22:33:18Z",
       "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
-      "downloads": 9
+      "downloads": 10
     },
     {
       "game_id": "nikke-pc",
@@ -76,7 +76,7 @@
       "published_at": "2026-12-23T17:39:58Z",
       "body": "# Chaos Zero Nightmare pt-BR v0.5.18\n\nCorreção urgente da v0.5.17 na build atual do jogo.\n\nProblema: na v0.5.17 o banco traduzido crescia além do tamanho original e o\nmanifest.ssra era gravado com o `dec` novo. Ao abrir o jogo, o launcher/STOVE\nrestaura o manifest ao original do servidor; com o tamanho declarado errado,\no jogo não lia o banco de textos e exibia as chaves dos registros\n(settings_category@title@graphics, ui_on, ui_common_apply...).\n\nCorreção:\n\n- Modo de crescimento desligado: o chunk traduzido volta a caber exatamente no\n  tamanho original (dec e comp iguais aos do servidor) e o manifest.ssra não\n  é tocado. A quantidade volta ao patamar anterior, com as telas e cartas\n  prioritárias traduzidas dentro do orçamento.\n- Dicionário mantido: base anterior com somente as substituições dos MDs\n  auditados v92 (glossário e textos aprovados pela revisora).\n- Aplicador mantém as correções de formato da build nova (tabela de arquivos\n  do manifest por contagem de chunks; fase XOR detectada automaticamente).\n\nCobertura medida na build atual, dentro do tamanho original:\n54.893 registros gravados de 120.156 textos (dec inalterado: 24.777.922 bytes).\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.18",
-      "downloads": 28
+      "downloads": 29
     },
     {
       "game_id": "chaos-zero-nightmare",
