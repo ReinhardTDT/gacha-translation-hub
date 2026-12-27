@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:46:12.459Z",
+  "updated_at": "2026-12-27T14:50:39.245Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-26T11:42:57Z",
       "body": "Pack 0.52.2 — correções de rótulo e compatibilidade com o hotfix de recursos 158.\n\n- Botão de configurações da barra de ações: \"Configurações\" virou \"Opções\" (o texto longo quebrava em duas linhas).\n- Botão do modo automático de cartas: \"Seleção Automática\" virou \"Automático\".\n- Compatível com a atualização de recursos 158 do jogo (2.3.0.158): o pack foi reaplicado sobre a base nova.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.26-v1",
-      "downloads": 10
+      "downloads": 11
     },
     {
       "game_id": "nte-steam",
