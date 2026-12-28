@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-27T23:05:08.472Z",
+  "updated_at": "2026-12-28T02:47:19.121Z",
   "entries": [
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.28-v1",
+      "name": "Stella Sora pt-BR 2026.12.28-v1",
+      "published_at": "2026-12-28T02:40:53Z",
+      "body": "Pack 0.52.2 reconfirmado sobre a base oficial 158 — e um aviso importante sobre as recompensas diárias/semanais.\n\n**Sobre não conseguir coletar as recompensas (diárias/semanais):**\nInvestigamos a fundo e o problema **não é da tradução**: testamos sua instalação com os arquivos 100% oficiais do jogo (baixados pelo Reparar, em inglês) e a coleta falha do mesmo jeito. Ou seja, é um bug da própria atualização 2.3.0.158 do Stella Sora. Nenhuma versão do pack resolve isso — só uma correção oficial em uma próxima atualização do jogo. Seus outros textos e recompensas seguem funcionando normalmente.\n\n- Tradução 0.52.2 reaplicada e verificada sobre a base oficial mais recente.\n- Instalação pelo hub: feche o jogo e atualize a tradução normalmente (o conteúdo do pack é o mesmo da 0.52.2; esta release serve para registrar a investigação e entregar o pack sobre a base 158).\n\nArquivos: `stella-ptbr-pack.zip` + `stella-aplicador.exe`.\n",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.28-v1",
+      "downloads": 0
+    },
     {
       "game_id": "stella-sora-steam",
       "game_title": "Stella Sora",
@@ -10,7 +21,7 @@
       "published_at": "2026-12-26T11:42:57Z",
       "body": "Pack 0.52.2 — correções de rótulo e compatibilidade com o hotfix de recursos 158.\n\n- Botão de configurações da barra de ações: \"Configurações\" virou \"Opções\" (o texto longo quebrava em duas linhas).\n- Botão do modo automático de cartas: \"Seleção Automática\" virou \"Automático\".\n- Compatível com a atualização de recursos 158 do jogo (2.3.0.158): o pack foi reaplicado sobre a base nova.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.26-v1",
-      "downloads": 14
+      "downloads": 18
     },
     {
       "game_id": "nte-steam",
@@ -21,7 +32,7 @@
       "published_at": "2026-12-25T20:15:42Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nCorreção: os textos que apareciam em espanhol (locres atualizados pelo jogo no PatchPaks) agora são entregues também pelo container Zen (.utoc/.ucas), incluindo os slots de Engine, OneEngineSDK (tela de login) e Online.\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.25-v1",
-      "downloads": 8
+      "downloads": 10
     },
     {
       "game_id": "nikke-pc",
@@ -32,7 +43,7 @@
       "published_at": "2026-12-24T22:33:18Z",
       "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
-      "downloads": 10
+      "downloads": 12
     },
     {
       "game_id": "nikke-pc",
@@ -154,17 +165,6 @@
       "body": "Tradução completa do Brown Dust 2 (PC) para PT-BR.\n\n- `bd2-ptbr-pack.zip` - 206.520 strings únicas traduzidas (manifesto + traducoes.jsonl)\n- `bd2-aplicador.exe` - aplica/restaura nos bancos de texto do jogo, com backup\n\nInstale pelo Gacha Translation Hub. Selecione INGLÊS no jogo para ver o português. Feche o jogo antes de aplicar ou restaurar.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v1",
       "downloads": 5
-    },
-    {
-      "game_id": "stella-sora-steam",
-      "game_title": "Stella Sora",
-      "accent": "#2DD4BF",
-      "tag": "2026.12.20-v1",
-      "name": "Stella Sora pt-BR 2026.12.20-v1",
-      "published_at": "2026-12-20T04:07:14Z",
-      "body": "Pack 0.51.0: 127.217 textos (16 bundles). Correcao importante: identificadores de camada de UI do AllEnum.lua nao sao mais traduzidos (o convite do Heartlink volta a abrir). Tabelas do jogo 100% e dialogos em Lua 100%.",
-      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.20-v1",
-      "downloads": 124
     },
     {
       "game_id": "blue-archive-steam",
