@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:27:29.904Z",
+  "updated_at": "2026-12-28T20:59:28.506Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-28T02:40:53Z",
       "body": "Pack 0.52.2 reconfirmado sobre a base oficial 158 — e um aviso importante sobre as recompensas diárias/semanais.\n\n**Sobre não conseguir coletar as recompensas (diárias/semanais):**\nInvestigamos a fundo e o problema **não é da tradução**: testamos sua instalação com os arquivos 100% oficiais do jogo (baixados pelo Reparar, em inglês) e a coleta falha do mesmo jeito. Ou seja, é um bug da própria atualização 2.3.0.158 do Stella Sora. Nenhuma versão do pack resolve isso — só uma correção oficial em uma próxima atualização do jogo. Seus outros textos e recompensas seguem funcionando normalmente.\n\n- Tradução 0.52.2 reaplicada e verificada sobre a base oficial mais recente.\n- Instalação pelo hub: feche o jogo e atualize a tradução normalmente (o conteúdo do pack é o mesmo da 0.52.2; esta release serve para registrar a investigação e entregar o pack sobre a base 158).\n\nArquivos: `stella-ptbr-pack.zip` + `stella-aplicador.exe`.\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.28-v1",
-      "downloads": 0
+      "downloads": 3
     },
     {
       "game_id": "stella-sora-steam",
@@ -32,7 +32,7 @@
       "published_at": "2026-12-25T20:15:42Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nCorreção: os textos que apareciam em espanhol (locres atualizados pelo jogo no PatchPaks) agora são entregues também pelo container Zen (.utoc/.ucas), incluindo os slots de Engine, OneEngineSDK (tela de login) e Online.\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.25-v1",
-      "downloads": 10
+      "downloads": 11
     },
     {
       "game_id": "nikke-pc",
