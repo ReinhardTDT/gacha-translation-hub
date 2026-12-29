@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:59:28.506Z",
+  "updated_at": "2026-12-29T03:32:50.421Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-28T02:40:53Z",
       "body": "Pack 0.52.2 reconfirmado sobre a base oficial 158 — e um aviso importante sobre as recompensas diárias/semanais.\n\n**Sobre não conseguir coletar as recompensas (diárias/semanais):**\nInvestigamos a fundo e o problema **não é da tradução**: testamos sua instalação com os arquivos 100% oficiais do jogo (baixados pelo Reparar, em inglês) e a coleta falha do mesmo jeito. Ou seja, é um bug da própria atualização 2.3.0.158 do Stella Sora. Nenhuma versão do pack resolve isso — só uma correção oficial em uma próxima atualização do jogo. Seus outros textos e recompensas seguem funcionando normalmente.\n\n- Tradução 0.52.2 reaplicada e verificada sobre a base oficial mais recente.\n- Instalação pelo hub: feche o jogo e atualize a tradução normalmente (o conteúdo do pack é o mesmo da 0.52.2; esta release serve para registrar a investigação e entregar o pack sobre a base 158).\n\nArquivos: `stella-ptbr-pack.zip` + `stella-aplicador.exe`.\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.28-v1",
-      "downloads": 3
+      "downloads": 14
     },
     {
       "game_id": "stella-sora-steam",
@@ -32,7 +32,7 @@
       "published_at": "2026-12-25T20:15:42Z",
       "body": "Tradução pt-BR de Neverness to Everness (Steam) para o Gacha Translation Hub. Atualizada para a versão do jogo de 23/12/2026.\n\nCobertura desta versão: 103.094 de 108.324 textos (95,2%).\n\nCorreção: os textos que apareciam em espanhol (locres atualizados pelo jogo no PatchPaks) agora são entregues também pelo container Zen (.utoc/.ucas), incluindo os slots de Engine, OneEngineSDK (tela de login) e Online.\n\nComo usar:\n1. Abra o Gacha Translation Hub e selecione Neverness to Everness.\n2. Clique em Instalar tradução.\n3. No jogo, selecione o idioma ESPANHOL (Español) para ver o português.\n\nATENÇÃO: o NTE tem anticheat de kernel — a tradução carrega arquivos modificados e um bypass de assinatura, e pode resultar em banimento da conta. Use por sua conta e risco.",
       "html_url": "https://github.com/ReinhardTDT/nte-ptbr/releases/tag/2026.12.25-v1",
-      "downloads": 11
+      "downloads": 13
     },
     {
       "game_id": "nikke-pc",
@@ -43,7 +43,7 @@
       "published_at": "2026-12-24T22:33:18Z",
       "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
-      "downloads": 12
+      "downloads": 18
     },
     {
       "game_id": "nikke-pc",
@@ -87,7 +87,7 @@
       "published_at": "2026-12-23T17:39:58Z",
       "body": "# Chaos Zero Nightmare pt-BR v0.5.18\n\nCorreção urgente da v0.5.17 na build atual do jogo.\n\nProblema: na v0.5.17 o banco traduzido crescia além do tamanho original e o\nmanifest.ssra era gravado com o `dec` novo. Ao abrir o jogo, o launcher/STOVE\nrestaura o manifest ao original do servidor; com o tamanho declarado errado,\no jogo não lia o banco de textos e exibia as chaves dos registros\n(settings_category@title@graphics, ui_on, ui_common_apply...).\n\nCorreção:\n\n- Modo de crescimento desligado: o chunk traduzido volta a caber exatamente no\n  tamanho original (dec e comp iguais aos do servidor) e o manifest.ssra não\n  é tocado. A quantidade volta ao patamar anterior, com as telas e cartas\n  prioritárias traduzidas dentro do orçamento.\n- Dicionário mantido: base anterior com somente as substituições dos MDs\n  auditados v92 (glossário e textos aprovados pela revisora).\n- Aplicador mantém as correções de formato da build nova (tabela de arquivos\n  do manifest por contagem de chunks; fase XOR detectada automaticamente).\n\nCobertura medida na build atual, dentro do tamanho original:\n54.893 registros gravados de 120.156 textos (dec inalterado: 24.777.922 bytes).\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.18",
-      "downloads": 29
+      "downloads": 31
     },
     {
       "game_id": "chaos-zero-nightmare",
@@ -142,7 +142,7 @@
       "published_at": "2026-12-20T21:47:40Z",
       "body": "Tradução pt-BR completa: textos do DB (SQLCipher) + textos em imagens/UI.\\n\\nO aplicador agora aplica automaticamente tanto o banco de dados quanto as imagens do jogo. Boxes expandidos para textos mais longos. Traduções abreviadas para caber nas caixas.\\n\\nInstalação via Gacha Translation Hub ou manual: ba-aplicador apply <pasta do jogo> <pack.zip> <pasta de backup>\\n\\nRequer Blue Archive (Steam).",
       "html_url": "https://github.com/ReinhardTDT/blue-archive-ptbr/releases/tag/v0.1.5",
-      "downloads": 45
+      "downloads": 46
     },
     {
       "game_id": "brown-dust-2-pc",
@@ -153,7 +153,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 101
+      "downloads": 103
     },
     {
       "game_id": "brown-dust-2-pc",
