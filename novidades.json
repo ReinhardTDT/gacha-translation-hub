@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:04:27.857Z",
+  "updated_at": "2026-12-30T00:27:53.268Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-28T02:40:53Z",
       "body": "Pack 0.52.2 reconfirmado sobre a base oficial 158 — e um aviso importante sobre as recompensas diárias/semanais.\n\n**Sobre não conseguir coletar as recompensas (diárias/semanais):**\nInvestigamos a fundo e o problema **não é da tradução**: testamos sua instalação com os arquivos 100% oficiais do jogo (baixados pelo Reparar, em inglês) e a coleta falha do mesmo jeito. Ou seja, é um bug da própria atualização 2.3.0.158 do Stella Sora. Nenhuma versão do pack resolve isso — só uma correção oficial em uma próxima atualização do jogo. Seus outros textos e recompensas seguem funcionando normalmente.\n\n- Tradução 0.52.2 reaplicada e verificada sobre a base oficial mais recente.\n- Instalação pelo hub: feche o jogo e atualize a tradução normalmente (o conteúdo do pack é o mesmo da 0.52.2; esta release serve para registrar a investigação e entregar o pack sobre a base 158).\n\nArquivos: `stella-ptbr-pack.zip` + `stella-aplicador.exe`.\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.28-v1",
-      "downloads": 17
+      "downloads": 19
     },
     {
       "game_id": "stella-sora-steam",
