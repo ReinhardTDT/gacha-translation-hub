@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31T16:44:45.798Z",
+  "updated_at": "2026-12-31T22:16:49.982Z",
   "entries": [
+    {
+      "game_id": "stella-sora-steam",
+      "game_title": "Stella Sora",
+      "accent": "#2DD4BF",
+      "tag": "2026.12.31-v1",
+      "name": "Stella Sora pt-BR 2026.12.31-v1",
+      "published_at": "2026-12-31T17:04:01Z",
+      "body": "Pack 0.53.0 — atualização para a build 2.3.1.160 (recursos 160).\n\n- A correção oficial das recompensas diárias/semanais veio na atualização 160 do jogo; esta versão da tradução já está realinhada a ela.\n- Textos novos ou alterados na 160 traduzidos (14 textos de tabelas + 5 falas de diálogo, incluindo a nova habilidade de chefe e o título \"Registro Obtido\" do gerador de builds).\n- Todo o restante da tradução (0.52.2) foi reaplicado e verificado sobre a base 160.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
+      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.31-v1",
+      "downloads": 2
+    },
     {
       "game_id": "stella-sora-steam",
       "game_title": "Stella Sora",
@@ -110,17 +121,6 @@
       "body": "# Chaos Zero Nightmare pt-BR v0.5.16\n\nGlossário auditado (MDs v92) aplicado ao dicionário.\n\n- 1.385 strings padronizadas em 65.842 entradas do dicionário, com tokens do jogo preservados.\n- Famílias principais: Draw Pile → Pilha de Compra; Defense-Based Damage → Dano baseado na Defesa;\n  Bind → Vínculo; Brand → Estigma (Mark continua Marca); Lead → Iniciativa; Haste → Rapidez;\n  Opener → Abertura; Exhaust → Exaurir/Exaustão; Vulnerable → Vulnerabilidade;\n  Weaken → Enfraquecimento; Ravage → Quebra; Epiphany → Epifania; Aether → Éter;\n  Bullet → Munição (nomes de carta preservados); Exchange Shop → Loja de Trocas.\n- Base de termos: czn_tools/glossario_czn.py, com a seção de origem de cada regra.\n- Cobertura medida pelo aplicador (registros efetivamente gravados): 111.188 de 115.668 registros do banco de textos. O número antigo do catálogo (53.765) estava defasado: o pack anterior também gravava ~111 mil registros com o mesmo dicionário de 65.842 entradas.\n\nO aplicador não mudou nesta versão; só o pack.\n",
       "html_url": "https://github.com/ReinhardTDT/czn-ptbr/releases/tag/v0.5.16",
       "downloads": 1
-    },
-    {
-      "game_id": "stella-sora-steam",
-      "game_title": "Stella Sora",
-      "accent": "#2DD4BF",
-      "tag": "2026.12.22-v1",
-      "name": "Stella Sora pt-BR 2026.12.22-v1",
-      "published_at": "2026-12-22T16:35:02Z",
-      "body": "Pack 0.52.0 — atualização do jogo 2.3.0 absorvida.\n\nO Stella Sora foi atualizado para a versão 2.3.0 em 22/12/2026 e esta versão realinha a tradução pt-BR à build nova:\n\n- 3.327 textos das tabelas (126 arquivos) e 3.501 strings de diálogo Lua (68 arquivos) novos ou alterados foram traduzidos.\n- Nada do que já estava traduzido foi perdido: os textos antigos continuam em pt-BR.\n- Texto em imagem (placas de título etc.) fica de fora desta vez: a atualização reescreveu os bundles de ícones e as imagens serão refeitas a partir dos bundles novos.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora). Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
-      "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.22-v1",
-      "downloads": 211
     },
     {
       "game_id": "nte-steam",
