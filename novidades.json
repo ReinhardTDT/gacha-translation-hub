@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:16:49.982Z",
+  "updated_at": "2027-01-01T02:50:10.848Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-31T17:04:01Z",
       "body": "Pack 0.53.0 — atualização para a build 2.3.1.160 (recursos 160).\n\n- A correção oficial das recompensas diárias/semanais veio na atualização 160 do jogo; esta versão da tradução já está realinhada a ela.\n- Textos novos ou alterados na 160 traduzidos (14 textos de tabelas + 5 falas de diálogo, incluindo a nova habilidade de chefe e o título \"Registro Obtido\" do gerador de builds).\n- Todo o restante da tradução (0.52.2) foi reaplicado e verificado sobre a base 160.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.31-v1",
-      "downloads": 2
+      "downloads": 7
     },
     {
       "game_id": "stella-sora-steam",
@@ -54,7 +54,7 @@
       "published_at": "2026-12-24T22:33:18Z",
       "body": "NIKKE PT-BR - pack v9 (leva 3: cartas do BUBBLE WAR em PT)\n\nNovidades desta versao (mesmos 921 lotes de texto, legendas e levs 1-2):\n- Seis cartas do minigame BUBBLE WAR (bm_ui_misc_card_green, green2, snow1, snow2, wilderness1, wilderness2) traduzidas inteiras na arte:\n  * Faixa \"BUBBLE WAR\" -> \"GUERRA DE BOLHAS\"\n  * Subtitulos manuscritos (Seu Orgulho Despedacado / Nenhuma Alianca com o Inimigo! / Esta Terra Vai Queimar! / Irmaos de Armas! / Avante! / O Mestre da Escuridao Chegou!)\n  * Banners: A FORTALEZA CAI! / O AMANHECER DA GUERRA! / A ESCURIDAO SE ERGUE! / MARCHA FORCADA! / VITORIA HEROICA! / A MARCHA DO REI!\n  * Corpo dos textos reescrito em serifada com acentos PT-BR.\n- Continuam os 12 bundles PT do hook ChunkStream (bubblemarch agora com 10 texturas: 4 da leva 2 + 6 cartas).\n- Pack: 214.662.741 B, sha256 3875992f450d4ebfb2e2a15735030d0f1c2221324e761e173de8cc227580749f. Aplicador inalterado (5769d5ae...).\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2026.12.24-v9",
-      "downloads": 28
+      "downloads": 30
     },
     {
       "game_id": "nikke-pc",
@@ -153,7 +153,7 @@
       "published_at": "2026-12-20T07:24:12Z",
       "body": "Correção de fontes: os acentos do português agora renderizam no próprio estilo do jogo (os glifos acentuados foram compostos dentro das fontes SCDream que o Brown Dust 2 usa na interface).\n\n- `bd2-ptbr-pack.zip` - 206.520 traduções + patch de fonte (`sharedassets0.assets` corrigido, aplicado com backup e restaurado pelo restore)\n- `bd2-aplicador.exe` - aplica/restaura na instalação do jogo\n\nFeche o jogo antes de aplicar. Selecione INGLÊS no jogo para ver o português.\n",
       "html_url": "https://github.com/ReinhardTDT/browndust2-ptbr/releases/tag/2026.12.20-v2",
-      "downloads": 116
+      "downloads": 117
     },
     {
       "game_id": "brown-dust-2-pc",
