@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:50:10.848Z",
+  "updated_at": "2027-01-01T10:20:27.075Z",
   "entries": [
     {
       "game_id": "stella-sora-steam",
@@ -10,7 +10,7 @@
       "published_at": "2026-12-31T17:04:01Z",
       "body": "Pack 0.53.0 — atualização para a build 2.3.1.160 (recursos 160).\n\n- A correção oficial das recompensas diárias/semanais veio na atualização 160 do jogo; esta versão da tradução já está realinhada a ela.\n- Textos novos ou alterados na 160 traduzidos (14 textos de tabelas + 5 falas de diálogo, incluindo a nova habilidade de chefe e o título \"Registro Obtido\" do gerador de builds).\n- Todo o restante da tradução (0.52.2) foi reaplicado e verificado sobre a base 160.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.31-v1",
-      "downloads": 7
+      "downloads": 9
     },
     {
       "game_id": "stella-sora-steam",
