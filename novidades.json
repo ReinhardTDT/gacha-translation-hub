@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:56:11.667Z",
+  "updated_at": "2027-01-02T04:44:58.539Z",
   "entries": [
     {
       "game_id": "nikke-pc",
@@ -10,7 +10,7 @@
       "published_at": "2027-01-01T17:07:06Z",
       "body": "NIKKE PT-BR - pack v10 (patch 2027-01-01, build 155.6.11)\n\nPacote refeito para o update de 01/01/2027 do jogo (revisoes: core 598148, dp 597673, saus 597454).\n\nO que mudou:\n- Todos os Locale_*.lsc do patch foram regerados pelo update (hashes novos). Os 30 bancos do pack foram\n  refeitos e renomeados para os novos stems: 543.970 linhas traduzidas (611.746 no total apos o update).\n- Os 12 bundles PT (texturas/prefabs com texto em imagem) foram reconstruidos sobre os bundles novos do patch:\n  banner do passe, Natal (COZY ROZY NATAL), REWARD/RESGATAR, OUTPOST DEFENSE, SUB MENU, ENTER, INICIAR,\n  DESAFIO, ~Toque para continuar~ e as 6 cartas do BUBBLE WAR.\n- Aplicador inalterado (8b553c6f...). O proxy sqlite3.dll dentro do pack continua o mesmo (a92fd8dd...).\n\nPack: 219.092.724 B, sha256 cce7fe514879df2e5f3e2b6ccd5d2dfd2815b776a595dcb14c1238b4a5a7dd7a.\nAplicador: 13.220.284 B, sha256 8b553c6fb5af78ab21073c4de34e87f9c5e571717eb97b765d4ab4b5d321b56b.\n\nAplicar pelo Hub com o jogo fechado; selecionar INGLES no jogo.\n",
       "html_url": "https://github.com/ReinhardTDT/nikke-ptbr/releases/tag/2027.01.01-v10",
-      "downloads": 5
+      "downloads": 7
     },
     {
       "game_id": "stella-sora-steam",
@@ -21,7 +21,7 @@
       "published_at": "2026-12-31T17:04:01Z",
       "body": "Pack 0.53.0 — atualização para a build 2.3.1.160 (recursos 160).\n\n- A correção oficial das recompensas diárias/semanais veio na atualização 160 do jogo; esta versão da tradução já está realinhada a ela.\n- Textos novos ou alterados na 160 traduzidos (14 textos de tabelas + 5 falas de diálogo, incluindo a nova habilidade de chefe e o título \"Registro Obtido\" do gerador de builds).\n- Todo o restante da tradução (0.52.2) foi reaplicado e verificado sobre a base 160.\n\nInstalação: pelo Gacha Translation Hub (carta Stella Sora), com o jogo fechado. Arquivos desta release: `stella-ptbr-pack.zip` (tradução) e `stella-aplicador.exe` (aplicador/restaurador).\n",
       "html_url": "https://github.com/ReinhardTDT/stella-sora-ptbr/releases/tag/2026.12.31-v1",
-      "downloads": 19
+      "downloads": 22
     },
     {
       "game_id": "stella-sora-steam",
